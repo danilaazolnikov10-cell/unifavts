@@ -2984,7 +2984,7 @@
   }
  ],
  "since_fact": 1,
- "next_post_at": "2026-11-29T10:40:51+00:00",
+ "next_post_at": "2026-11-29T19:12:17+00:00",
  "recent": [
   {
    "title": "A planet 320 light-years away confirms what scientists long suspected",
@@ -3596,7 +3596,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-11-28T04:13:33+00:00",
- "ranking_day": "2026-11-24",
+ "ranking_day": "2026-11-29",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -3637,7 +3637,8 @@
   "grasc:2026:AS0202:Australia",
   "grasc:2026:AS0103:United States",
   "grasc:2026:AS0208:Canada",
-  "arwus:2026:70"
+  "arwus:2026:70",
+  "rise:2026:AS0227"
  ],
  "profiled": [
   "Rockefeller University",
