@@ -2261,7 +2261,7 @@
   "284a39e2dc64",
   "0ec96d1f0c9d"
  ],
- "last_kind": "fact",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -2542,17 +2542,6 @@
   "University of La Plata"
  ],
  "pool": [
-  {
-   "id": "4e449716da96",
-   "link": "https://monitor.icef.com/2026/11/new-international-enrolments-in-us-fell-18-in-2025-26-new-data-says-trend-is-continuing/",
-   "outlet": "ICEF Monitor",
-   "kind": "admissions",
-   "title": "New international enrolments in US fell -18% in 2025/26; new data says trend is continuing",
-   "date": "2026-11-16T22:33:57+00:00",
-   "rating": 7.6,
-   "timely": 1,
-   "tier": "reserve"
-  },
   {
    "id": "d5212f1a926d",
    "link": "https://thepienews.com/tighter-compliance-not-tactic-to-manage-international-student-numbers-says-uk-home-office/",
@@ -2994,13 +2983,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 0,
- "next_post_at": "2026-11-28T22:25:45+00:00",
+ "since_fact": 1,
+ "next_post_at": "2026-11-29T03:48:02+00:00",
  "recent": [
-  {
-   "title": "5 Colleges Sign On as Founding Members of New Accreditor",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "A planet 320 light-years away confirms what scientists long suspected",
    "outlet": "ScienceDaily"
@@ -3596,14 +3581,18 @@
   {
    "title": "Canada plans 2027 pilot to speed up study-permit processing",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "New international enrolments in US fell -18% in 2025/26; new data says trend is continuing",
+   "outlet": "ICEF Monitor"
   }
  ],
  "last_outlets": [
-  "Inside Higher Ed",
   "The PIE News",
   "The PIE News",
   "The PIE News",
-  "Википедия"
+  "Википедия",
+  "ICEF Monitor"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-11-28T04:13:33+00:00",
