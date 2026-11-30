@@ -2259,7 +2259,27 @@
   "b19d92564b49",
   "6121335bd5a3",
   "284a39e2dc64",
-  "0ec96d1f0c9d"
+  "0ec96d1f0c9d",
+  "d405914631c2",
+  "42d7d1f9da4b",
+  "fbce515ae753",
+  "9c4d2b551bda",
+  "2dfb83ae34cb",
+  "a929230c38f2",
+  "ba7e3e7e006d",
+  "ddebd787d8d7",
+  "1bdb7cb86951",
+  "696306cad3c8",
+  "3c4d16ea1315",
+  "5c4e5c43ca19",
+  "28385f33b170",
+  "ee86de2a480b",
+  "0acca2852ce4",
+  "d90eb4ed5db5",
+  "e7ac777eafab",
+  "06931c7396f6",
+  "464fd8f43bda",
+  "0dff212b46ac"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -2939,17 +2959,6 @@
    "tier": "reserve"
   },
   {
-   "id": "2964048fefbd",
-   "link": "https://thepienews.com/australia-faces-challenging-2027-as-early-international-student-figures-emerge/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Australia faces challenging 2027 as early international student figures emerge",
-   "date": "2026-11-26T11:37:12+00:00",
-   "rating": 8.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "d25a45a9e68e",
    "link": "https://thepienews.com/iran-looks-to-online-courses-to-recruit-students-in-kenya/",
    "outlet": "The PIE News",
@@ -2983,13 +2992,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 1,
- "next_post_at": "2026-11-29T19:12:17+00:00",
+ "since_fact": 2,
+ "next_post_at": "2026-11-30T02:03:54+00:00",
  "recent": [
-  {
-   "title": "A planet 320 light-years away confirms what scientists long suspected",
-   "outlet": "ScienceDaily"
-  },
   {
    "title": "Congressional Democrats Condemn MSI Funding Transfer",
    "outlet": "Inside Higher Ed"
@@ -3585,14 +3590,18 @@
   {
    "title": "New international enrolments in US fell -18% in 2025/26; new data says trend is continuing",
    "outlet": "ICEF Monitor"
+  },
+  {
+   "title": "Australia faces challenging 2027 as early international student figures emerge",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
   "The PIE News",
   "The PIE News",
-  "The PIE News",
   "Википедия",
-  "ICEF Monitor"
+  "ICEF Monitor",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-11-28T04:13:33+00:00",
