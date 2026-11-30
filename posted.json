@@ -2279,7 +2279,47 @@
   "e7ac777eafab",
   "06931c7396f6",
   "464fd8f43bda",
-  "0dff212b46ac"
+  "0dff212b46ac",
+  "a78c5c728674",
+  "70a187d6f4ac",
+  "dc902ab0ee5a",
+  "707585796694",
+  "12d0fc69c8e1",
+  "131208538a85",
+  "c6a784695b5f",
+  "1cb6f8118c62",
+  "b04711257a27",
+  "adacf68a836b",
+  "a1e4bd96ea15",
+  "91d75deba670",
+  "e70d2493ab41",
+  "c21cbd212b9f",
+  "08654c12bf15",
+  "48adbe7b4001",
+  "cac880d1f73e",
+  "74660c33b3c2",
+  "b59f535d2996",
+  "9356f8d9ebf6",
+  "df43cd5e3af4",
+  "15fd4d764f39",
+  "bd4ae6c9366c",
+  "764b97b04e88",
+  "4eee8e025a90",
+  "ed6172a1258e",
+  "69eb1c66ffbc",
+  "6f9936d570ab",
+  "894616ceef82",
+  "8e16b4fc7e40",
+  "727a692a1bd0",
+  "8711a6cca3e2",
+  "c3b46ccdebcd",
+  "97e91c8eb4b0",
+  "6dee3fa22743",
+  "4b1c7308260b",
+  "a9a9da802706",
+  "55da31fb48e8",
+  "078c12de9900",
+  "c1f15f451495"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -2990,15 +3030,33 @@
    "rating": 6.5,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "a1e4bd96ea15",
+   "link": "https://thepienews.com/australia-adds-aud-1500-onshore-charge-for-student-visa-applicants/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
+   "date": "2026-11-30T15:01:29+00:00",
+   "rating": 8.4,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "cac880d1f73e",
+   "link": "https://thepienews.com/reform-uk-pledges-to-scrap-graduate-route-scam-if-elected/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
+   "date": "2026-11-30T12:54:00+00:00",
+   "rating": 9.0,
+   "timely": 1,
+   "tier": "top"
   }
  ],
- "since_fact": 2,
- "next_post_at": "2026-11-30T09:53:18+00:00",
+ "since_fact": 3,
+ "next_post_at": "2026-12-01T00:36:28+00:00",
  "recent": [
-  {
-   "title": "Congressional Democrats Condemn MSI Funding Transfer",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "Longtime Legal Advocate Decries ‘Coordinated Assault’ on Noncitizens’ Rights",
    "outlet": "Inside Higher Ed"
@@ -3594,13 +3652,17 @@
   {
    "title": "Australia faces challenging 2027 as early international student figures emerge",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "UK’s financial threshold rises again for international students",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
   "The PIE News",
-  "The PIE News",
   "Википедия",
   "ICEF Monitor",
+  "The PIE News",
   "The PIE News"
  ],
  "arwu_year": 2026,
