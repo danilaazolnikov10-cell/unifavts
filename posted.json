@@ -2319,7 +2319,48 @@
   "a9a9da802706",
   "55da31fb48e8",
   "078c12de9900",
-  "c1f15f451495"
+  "c1f15f451495",
+  "3ccd163cabe0",
+  "059297f77e4e",
+  "9cc2428d431e",
+  "baf74615294d",
+  "745d10237f83",
+  "7ac549db0765",
+  "170ed6e2b6d4",
+  "6321bf4050c2",
+  "25eda718e260",
+  "e186c4d9e05b",
+  "d115d63eee85",
+  "7d3798a2d122",
+  "9f42fb72d0a9",
+  "c44aeb0d4c99",
+  "7045ef6e0d8b",
+  "ef122db100d7",
+  "ae5eaff0c134",
+  "a1bde53921bd",
+  "a04242540fb7",
+  "122e315a5091",
+  "991c0bb33808",
+  "0e3bc8686c62",
+  "907230495691",
+  "861aec8cad0b",
+  "7f8f25fd407c",
+  "1d0781313883",
+  "81df4b47cf7a",
+  "85ea5e68fc17",
+  "4733660ba6f7",
+  "1b0bc21e9cab",
+  "6b2abe778570",
+  "375956a34d04",
+  "0a6feca03966",
+  "fb183e732128",
+  "b0e437f2fd03",
+  "0e26cd44ef4d",
+  "a9d485756310",
+  "965c43173edb",
+  "83db39f4afce",
+  "81bc99e15c77",
+  "0657bb1c4d5c"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3040,7 +3081,7 @@
    "date": "2026-11-30T15:01:29+00:00",
    "rating": 8.4,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
   },
   {
    "id": "cac880d1f73e",
@@ -3051,16 +3092,56 @@
    "date": "2026-11-30T12:54:00+00:00",
    "rating": 9.0,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
+  },
+  {
+   "id": "9cc2428d431e",
+   "link": "https://www.highereddive.com/news/education-department-rescinds-118-guidance-documents/876505/",
+   "outlet": "Higher Ed Dive",
+   "kind": "admissions",
+   "title": "Education Department rescinds 118 guidance documents",
+   "date": "2026-12-04T17:42:00-05:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "25eda718e260",
+   "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "outlet": "NASA",
+   "kind": "science",
+   "title": "Artemis III Crew Inspects Orion",
+   "date": "2026-12-04T17:19:39+00:00",
+   "rating": 6.1,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "d115d63eee85",
+   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "NIH Plans to Require Grantees to Publish Preprints of Findings",
+   "date": "2026-12-04T16:15:00+00:00",
+   "rating": 6.9,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "81bc99e15c77",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+   "date": "2026-12-04T02:36:17-05:00",
+   "rating": 6.1,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 3,
- "next_post_at": "2026-12-04T16:56:24+00:00",
+ "since_fact": 4,
+ "next_post_at": "2026-12-05T00:45:36+00:00",
  "recent": [
-  {
-   "title": "Longtime Legal Advocate Decries ‘Coordinated Assault’ on Noncitizens’ Rights",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "International graduates deliver $1.7tn lifetime boost to host economies",
    "outlet": "The PIE News"
@@ -3656,14 +3737,18 @@
   {
    "title": "UK’s financial threshold rises again for international students",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Spain’s popularity among international students keeps growing",
+   "outlet": "ICEF Monitor"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "Википедия",
   "ICEF Monitor",
   "The PIE News",
-  "The PIE News"
+  "The PIE News",
+  "ICEF Monitor"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-11-28T04:13:33+00:00",
