@@ -2360,7 +2360,47 @@
   "965c43173edb",
   "83db39f4afce",
   "81bc99e15c77",
-  "0657bb1c4d5c"
+  "0657bb1c4d5c",
+  "0161d90b6fe2",
+  "8aebd9f9a776",
+  "37f4fb655184",
+  "c9360c9b0305",
+  "65cdc8cfed1e",
+  "138114364fe3",
+  "16132f9913a1",
+  "eaa91ee6f78b",
+  "de161bbb1771",
+  "a2f9179f47d4",
+  "a6b2152375b2",
+  "9450e841b092",
+  "3ccd39102b17",
+  "fd07df3c77a1",
+  "11477a4fc9b0",
+  "b672e0bf11e7",
+  "dd9ae9171b43",
+  "291556d437f3",
+  "328e13e13d22",
+  "1f90e0ec88ea",
+  "45fb80289ea1",
+  "4654a5f3d71b",
+  "f0ce7d1a05d9",
+  "b8f7d1b14c83",
+  "80e0ec30b4ba",
+  "2adec0e6d5fe",
+  "a8b7409fcd59",
+  "0fc24d55bb5e",
+  "a446155e7e8a",
+  "2aa031ce8bf7",
+  "9f8537e6809c",
+  "67e1399c1f67",
+  "f46917f84176",
+  "68c196859e8f",
+  "3f8ba1ea1de4",
+  "6129c5d01954",
+  "fc025bb5857b",
+  "34e06c655db5",
+  "e80b631dad14",
+  "b54910ccdb07"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3137,15 +3177,44 @@
    "rating": 6.1,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "291556d437f3",
+   "link": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts/",
+   "outlet": "ICEF Monitor",
+   "kind": "admissions",
+   "title": "The UK study visa data through September 2026 in four charts",
+   "date": "2026-12-04T01:34:32+00:00",
+   "rating": 7.0,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "45fb80289ea1",
+   "link": "https://www.highereddive.com/news/fitch-moodys-issue-gloomy-forecasts-for-higher-ed-in-2027/876349/",
+   "outlet": "Higher Ed Dive",
+   "kind": "admissions",
+   "title": "Fitch, Moody’s issue gloomy forecasts for higher ed in 2027",
+   "date": "2026-12-03T17:20:00-05:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "a446155e7e8a",
+   "link": "https://thepienews.com/breaking-uk-home-office-revokes-buckinghamshire-new-universitys-student-sponsor-licence/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
+   "date": "2026-12-03T15:14:39+00:00",
+   "rating": 8.6,
+   "timely": 1,
+   "tier": "top"
   }
  ],
- "since_fact": 4,
- "next_post_at": "2026-12-05T14:19:10+00:00",
+ "since_fact": 5,
+ "next_post_at": "2026-12-05T23:24:19+00:00",
  "recent": [
-  {
-   "title": "International graduates deliver $1.7tn lifetime boost to host economies",
-   "outlet": "The PIE News"
-  },
   {
    "title": "You Can’t Build Golden Science Without Global Talent",
    "outlet": "Inside Higher Ed"
@@ -3741,14 +3810,18 @@
   {
    "title": "Spain’s popularity among international students keeps growing",
    "outlet": "ICEF Monitor"
+  },
+  {
+   "title": "UK unis facing £1bn income gap as international recruitment drops",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "Википедия",
   "ICEF Monitor",
   "The PIE News",
   "The PIE News",
-  "ICEF Monitor"
+  "ICEF Monitor",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-05T04:38:03+00:00",
