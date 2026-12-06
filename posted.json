@@ -3280,7 +3280,7 @@
   }
  ],
  "since_fact": 6,
- "next_post_at": "2026-12-06T11:25:19+00:00",
+ "next_post_at": "2026-12-06T20:33:18+00:00",
  "recent": [
   {
    "title": "New Earnings Test Will Have Limited but Concentrated Impact",
@@ -3892,7 +3892,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-05T04:38:03+00:00",
- "ranking_day": "2026-12-04",
+ "ranking_day": "2026-12-06",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -3935,7 +3935,8 @@
   "grasc:2026:AS0208:Canada",
   "arwus:2026:70",
   "rise:2026:AS0227",
-  "rise:2026:AS0502"
+  "rise:2026:AS0502",
+  "grasc:2026:AS0202:Saudi Arabia"
  ],
  "profiled": [
   "Rockefeller University",
