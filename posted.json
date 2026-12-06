@@ -2400,7 +2400,41 @@
   "fc025bb5857b",
   "34e06c655db5",
   "e80b631dad14",
-  "b54910ccdb07"
+  "b54910ccdb07",
+  "a6d53fb01684",
+  "4518dd6008a8",
+  "1a7930194a0a",
+  "500cfaea1123",
+  "052f92aff830",
+  "56e9bde9b53e",
+  "0eb88febb550",
+  "1f9d98a39a04",
+  "b3051b6e7630",
+  "029700ecbc2d",
+  "764849cb13b4",
+  "5eb5fa27a80a",
+  "22c7385d541d",
+  "71b891fec2bd",
+  "739be7dc36c6",
+  "41fd2f62c72c",
+  "44da0323af4d",
+  "5f5d791399ca",
+  "0db703b01074",
+  "92aa420000d8",
+  "a6e3aeeabd92",
+  "3a093e74bacf",
+  "bd1d117cb750",
+  "a3190c09669c",
+  "8ef987faacb3",
+  "144d751fb6b7",
+  "ec9194669bd6",
+  "e44cd33d347d",
+  "e5d4643c14f4",
+  "1ad91181e9ba",
+  "bf105b925c06",
+  "dedf28124b6e",
+  "66740861c05c",
+  "e96a2bd9c406"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3201,24 +3235,53 @@
    "tier": "reserve"
   },
   {
-   "id": "a446155e7e8a",
-   "link": "https://thepienews.com/breaking-uk-home-office-revokes-buckinghamshire-new-universitys-student-sponsor-licence/",
+   "id": "0eb88febb550",
+   "link": "https://thepienews.com/taiwan-wants-70-of-international-graduates-to-stay-for-work/",
    "outlet": "The PIE News",
    "kind": "admissions",
-   "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
-   "date": "2026-12-03T15:14:39+00:00",
-   "rating": 8.6,
+   "title": "Taiwan wants 70% of international graduates to stay for work",
+   "date": "2026-12-02T16:26:03+00:00",
+   "rating": 6.9,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "22c7385d541d",
+   "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "outlet": "MIT Technology Review",
+   "kind": "science",
+   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "date": "2026-12-02T10:00:00+00:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "a6e3aeeabd92",
+   "link": "https://www.highereddive.com/news/kentucky-democrat-seeks-repeal-of-anti-dei-law-and-protection-for-race-base/876085/",
+   "outlet": "Higher Ed Dive",
+   "kind": "admissions",
+   "title": "Kentucky Democrat seeks repeal of anti-DEI law and protection for race-based scholarships",
+   "date": "2026-12-01T18:40:00-05:00",
+   "rating": 8.0,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "3a093e74bacf",
+   "link": "https://thepienews.com/permanent-residency-not-a-guarantee-but-canada-needs-and-wants-talent/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Permanent residency not a guarantee but Canada “needs and wants talent”",
+   "date": "2026-12-01T17:51:55+00:00",
+   "rating": 7.5,
    "timely": 1,
    "tier": "top"
   }
  ],
- "since_fact": 5,
- "next_post_at": "2026-12-05T23:24:19+00:00",
+ "since_fact": 6,
+ "next_post_at": "2026-12-06T04:35:27+00:00",
  "recent": [
-  {
-   "title": "You Can’t Build Golden Science Without Global Talent",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "New Earnings Test Will Have Limited but Concentrated Impact",
    "outlet": "Inside Higher Ed"
@@ -3814,13 +3877,17 @@
   {
    "title": "UK unis facing £1bn income gap as international recruitment drops",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "ICEF Monitor",
   "The PIE News",
   "The PIE News",
   "ICEF Monitor",
+  "The PIE News",
   "The PIE News"
  ],
  "arwu_year": 2026,
