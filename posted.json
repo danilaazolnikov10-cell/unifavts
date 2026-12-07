@@ -2448,7 +2448,50 @@
   "f5bc81d09083",
   "3308a36f5525",
   "eff467f01cb9",
-  "eccf8e875292"
+  "eccf8e875292",
+  "fe97bc12234f",
+  "cc4925b88718",
+  "7772f62ad96d",
+  "0d066d693aa3",
+  "db9b358c5144",
+  "d0da4563dcab",
+  "cfb36465f7e3",
+  "d95b39488b37",
+  "59066b94a3f7",
+  "fc3ed583d378",
+  "3a153cbea980",
+  "81041bdbea54",
+  "d0bc6b3b1fb3",
+  "7c6e87c8ffeb",
+  "99623d06de9f",
+  "fd0a5949d702",
+  "af04a7a4507e",
+  "20aebe507af4",
+  "4ecd930c2b03",
+  "f1e3c2983b6f",
+  "4d0354be2f82",
+  "59b1c78a985d",
+  "c9bec826510e",
+  "f1418d0bf58e",
+  "e95119d4c873",
+  "c3e2f9fc7676",
+  "e26d6001decc",
+  "ae2ad727100b",
+  "dc860558b7e2",
+  "bdd1eafc266b",
+  "eb6acc2a9aa4",
+  "754b93fc45e9",
+  "79c8925bd1d7",
+  "338000abc84f",
+  "2a8b3b8eafda",
+  "704283a02e0f",
+  "2eb82b198612",
+  "e6672626ef88",
+  "70433292c2bc",
+  "64740def983d",
+  "b9cabbd6a480",
+  "c910bdc82886",
+  "342e1618c30e"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3302,15 +3345,44 @@
    "rating": 6.7,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "af04a7a4507e",
+   "link": "https://thepienews.com/sri-lanka-plans-tighter-oversight-of-transnational-education/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Sri Lanka plans tighter oversight of transnational education",
+   "date": "2026-12-07T16:50:39+00:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "20aebe507af4",
+   "link": "https://thepienews.com/vietnams-push-for-english-medium-instruction/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Vietnam’s push for English medium instruction",
+   "date": "2026-12-07T16:34:46+00:00",
+   "rating": 7.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "eb6acc2a9aa4",
+   "link": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/",
+   "outlet": "Higher Ed Dive",
+   "kind": "admissions",
+   "title": "Proposed OMB rule would upend scientific research, experts say",
+   "date": "2026-12-07T05:00:00-05:00",
+   "rating": 7.1,
+   "timely": 1,
+   "tier": "top"
   }
  ],
- "since_fact": 7,
- "next_post_at": "2026-12-07T10:21:17+00:00",
+ "since_fact": 8,
+ "next_post_at": "2026-12-08T00:59:30+00:00",
  "recent": [
-  {
-   "title": "Scientists make stunning discovery that could help explain why life exists",
-   "outlet": "ScienceDaily"
-  },
   {
    "title": "What is happening with international student numbers in Canada so far this year?",
    "outlet": "ICEF Monitor"
@@ -3906,14 +3978,18 @@
   {
    "title": "The UK study visa data through September 2026 in four charts",
    "outlet": "ICEF Monitor"
+  },
+  {
+   "title": "Students at Buckinghamshire New University will no longer be eligible for Graduate Route visa",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "ICEF Monitor",
   "The PIE News",
   "The PIE News",
-  "ICEF Monitor"
+  "ICEF Monitor",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-05T04:38:03+00:00",
