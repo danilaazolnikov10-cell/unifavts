@@ -2434,7 +2434,21 @@
   "bf105b925c06",
   "dedf28124b6e",
   "66740861c05c",
-  "e96a2bd9c406"
+  "e96a2bd9c406",
+  "f9de1762ac73",
+  "c1c2c21dcf2c",
+  "eb27f4e0cc4d",
+  "ce3bf31ee510",
+  "47fddd3c842d",
+  "6c8d8f380d5e",
+  "a5fc038ce768",
+  "f8cf112ee57c",
+  "2c28a78ab8df",
+  "bfa68004a1bf",
+  "f5bc81d09083",
+  "3308a36f5525",
+  "eff467f01cb9",
+  "eccf8e875292"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3213,17 +3227,6 @@
    "tier": "reserve"
   },
   {
-   "id": "291556d437f3",
-   "link": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts/",
-   "outlet": "ICEF Monitor",
-   "kind": "admissions",
-   "title": "The UK study visa data through September 2026 in four charts",
-   "date": "2026-12-04T01:34:32+00:00",
-   "rating": 7.0,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "45fb80289ea1",
    "link": "https://www.highereddive.com/news/fitch-moodys-issue-gloomy-forecasts-for-higher-ed-in-2027/876349/",
    "outlet": "Higher Ed Dive",
@@ -3265,7 +3268,7 @@
    "date": "2026-12-01T18:40:00-05:00",
    "rating": 8.0,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
   },
   {
    "id": "3a093e74bacf",
@@ -3276,16 +3279,34 @@
    "date": "2026-12-01T17:51:55+00:00",
    "rating": 7.5,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
+  },
+  {
+   "id": "f5bc81d09083",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+   "date": "2026-12-06T01:39:56-05:00",
+   "rating": 6.7,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "eccf8e875292",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+   "date": "2026-12-05T16:29:51-05:00",
+   "rating": 6.7,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 6,
- "next_post_at": "2026-12-06T20:33:18+00:00",
+ "since_fact": 7,
+ "next_post_at": "2026-12-07T02:27:41+00:00",
  "recent": [
-  {
-   "title": "New Earnings Test Will Have Limited but Concentrated Impact",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "Scientists make stunning discovery that could help explain why life exists",
    "outlet": "ScienceDaily"
@@ -3881,14 +3902,18 @@
   {
    "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "The UK study visa data through September 2026 in four charts",
+   "outlet": "ICEF Monitor"
   }
  ],
  "last_outlets": [
   "The PIE News",
-  "The PIE News",
   "ICEF Monitor",
   "The PIE News",
-  "The PIE News"
+  "The PIE News",
+  "ICEF Monitor"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-05T04:38:03+00:00",
