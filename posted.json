@@ -2491,7 +2491,49 @@
   "64740def983d",
   "b9cabbd6a480",
   "c910bdc82886",
-  "342e1618c30e"
+  "342e1618c30e",
+  "9652222ce8a4",
+  "0b9a30db3104",
+  "9c68a0ab326a",
+  "9e5253bccfa8",
+  "6df8c2adbdca",
+  "40d6c17676b4",
+  "6da5f385dba8",
+  "e2006abbf6b4",
+  "cdc49a861a52",
+  "fa2897244d29",
+  "aa23acf359ab",
+  "6ca90901a4ce",
+  "8dd3b13003b1",
+  "cc2340cc09d6",
+  "2d3c5c393d44",
+  "aba798d2b850",
+  "da3a9388c809",
+  "6dea739f403d",
+  "360e39403cfd",
+  "eeb13893511b",
+  "ac808aca1d9a",
+  "918bfa029a00",
+  "a828fe881e21",
+  "ab9ae5118231",
+  "4b27d7573cfc",
+  "500c603cbeaf",
+  "ff99adc36b4a",
+  "9e187bba8b9b",
+  "f1dfb498403c",
+  "ece5da9032d6",
+  "fdeace86b777",
+  "6de2728ef8e3",
+  "20bb97a79305",
+  "f897c4abba20",
+  "fdf1d51438ba",
+  "dddd36b7242a",
+  "03539591037e",
+  "a9f6a9ad2032",
+  "abcf4e856a26",
+  "e2a09939bb5d",
+  "66a85c9da828",
+  "ee29415c7e40"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3369,24 +3411,31 @@
    "tier": "reserve"
   },
   {
-   "id": "eb6acc2a9aa4",
-   "link": "https://www.highereddive.com/news/proposed-omb-rule-would-upend-scientific-research-experts-say/876381/",
-   "outlet": "Higher Ed Dive",
+   "id": "cc2340cc09d6",
+   "link": "https://thepienews.com/four-in-10-international-grads-stay-on-in-study-country/",
+   "outlet": "The PIE News",
    "kind": "admissions",
-   "title": "Proposed OMB rule would upend scientific research, experts say",
-   "date": "2026-12-07T05:00:00-05:00",
-   "rating": 7.1,
-   "timely": 1,
-   "tier": "top"
+   "title": "Four in 10 international grads stay on in study country",
+   "date": "2026-12-08T17:22:20+00:00",
+   "rating": 6.9,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "360e39403cfd",
+   "link": "https://thepienews.com/leicester-explores-a-teaching-campus-in-hyderabad/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Leicester explores a teaching campus in Hyderabad",
+   "date": "2026-12-08T15:29:32+00:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 8,
- "next_post_at": "2026-12-08T09:02:55+00:00",
+ "since_fact": 9,
+ "next_post_at": "2026-12-08T22:00:59+00:00",
  "recent": [
-  {
-   "title": "What is happening with international student numbers in Canada so far this year?",
-   "outlet": "ICEF Monitor"
-  },
   {
    "title": "Rebuilding the Student Safety Net",
    "outlet": "Inside Higher Ed"
@@ -3982,13 +4031,17 @@
   {
    "title": "Students at Buckinghamshire New University will no longer be eligible for Graduate Route visa",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Compliance ratings should recognise risk management",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "ICEF Monitor",
   "The PIE News",
   "The PIE News",
   "ICEF Monitor",
+  "The PIE News",
   "The PIE News"
  ],
  "arwu_year": 2026,
