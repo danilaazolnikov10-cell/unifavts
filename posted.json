@@ -3455,7 +3455,7 @@
   }
  ],
  "since_fact": 10,
- "next_post_at": "2026-12-09T05:48:05+00:00",
+ "next_post_at": "2026-12-09T20:42:29+00:00",
  "recent": [
   {
    "title": "More U.K. Universities End Turnitin Contracts as Concerns Mount",
@@ -4067,7 +4067,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-05T04:38:03+00:00",
- "ranking_day": "2026-12-06",
+ "ranking_day": "2026-12-09",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4111,7 +4111,8 @@
   "arwus:2026:70",
   "rise:2026:AS0227",
   "rise:2026:AS0502",
-  "grasc:2026:AS0202:Saudi Arabia"
+  "grasc:2026:AS0202:Saudi Arabia",
+  "grasc:2026:AS0207:France"
  ],
  "profiled": [
   "Rockefeller University",
