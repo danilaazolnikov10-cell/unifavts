@@ -2554,9 +2554,52 @@
   "20dd245decf0",
   "8ed0eece21ff",
   "e83551748f6d",
-  "bbdc11004d02"
+  "bbdc11004d02",
+  "9be78f15c55b",
+  "79624d708fc4",
+  "7a285d144a8c",
+  "96809c62ddc4",
+  "98127d168ea8",
+  "401c5b8f4590",
+  "d7d5f8dcac24",
+  "2eb07b36afa4",
+  "7f4848c1dbbe",
+  "6009f4d4aef6",
+  "59e56bfade1e",
+  "2c42737af2a4",
+  "98be4fe553ee",
+  "a56a437c7260",
+  "b0ec413e6e71",
+  "6ec42781c35d",
+  "f135e06593d0",
+  "3452a9fe6f70",
+  "5d3694bbf977",
+  "69da7ac0ee48",
+  "5e309e35a57a",
+  "5988b1487020",
+  "280200eab3d0",
+  "e039efa3e332",
+  "a02f0fe36ba6",
+  "ecf3e5908f5f",
+  "4f368fedcb39",
+  "1a20e588959a",
+  "70e078650107",
+  "b296efcd76ad",
+  "f60caf1d1dfe",
+  "6943bef5480b",
+  "b536480ba6d2",
+  "fda8a0cac6af",
+  "4931f6b68b72",
+  "ef8d0a58d3d6",
+  "79fe359adf20",
+  "9c5898bf4a38",
+  "6e72e7e8bc6f",
+  "f1f1de772d4e",
+  "64df6ec645d9",
+  "f79924dac34f",
+  "3e6ada449d3e"
  ],
- "last_kind": "science",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3452,15 +3495,143 @@
    "rating": 6.5,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "2eb07b36afa4",
+   "link": "https://monitor.icef.com/2026/12/a-glimpse-into-african-students-approach-to-study-abroad-going-into-2027/",
+   "outlet": "ICEF Monitor",
+   "kind": "admissions",
+   "title": "A glimpse into African students’ approach to study abroad going into 2027",
+   "date": "2026-12-10T19:24:41+00:00",
+   "rating": 6.9,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "98be4fe553ee",
+   "link": "https://www.sciencenews.org/article/climate-change-health-endangerment",
+   "outlet": "Science News",
+   "kind": "science",
+   "title": "Evidence for climate change’s impact on health continues to mount",
+   "date": "2026-12-10T15:00:00+00:00",
+   "rating": 6.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "a56a437c7260",
+   "link": "https://thepienews.com/sector-reacts-to-australias-long-awaited-international-education-framework/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Sector reacts to Australia’s long-awaited international education framework",
+   "date": "2026-12-10T14:57:58+00:00",
+   "rating": 7.1,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "3452a9fe6f70",
+   "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+   "outlet": "MIT Technology Review",
+   "kind": "science",
+   "title": "The Download: An AI doomsday forecast and the end of gas stations",
+   "date": "2026-12-10T13:10:00+00:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "e039efa3e332",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "A popular superfood could help fight vitamin B12 deficiency",
+   "date": "2026-12-10T06:35:19-05:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "70e078650107",
+   "link": "https://www.highereddive.com/news/ai-is-reshaping-the-entry-level-job-landscape-poll-finds/876895/",
+   "outlet": "Higher Ed Dive",
+   "kind": "admissions",
+   "title": "AI is reshaping the entry-level job landscape, poll finds",
+   "date": "2026-12-10T05:00:00-05:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "b296efcd76ad",
+   "link": "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon",
+   "outlet": "ScienceAlert",
+   "kind": "science",
+   "title": "World First: Quantum Entanglement Achieved Between a Free Electron And a Photon",
+   "date": "2026-12-10T09:00:00+00:00",
+   "rating": 7.2,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "b536480ba6d2",
+   "link": "https://www.insidehighered.com/news/government/science-research-policy/2026/12/10/how-proposed-farm-bill-could-support-public-land",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "How the Proposed Farm Bill Could Support Public Land-Grants",
+   "date": "2026-12-10T08:00:00+00:00",
+   "rating": 6.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "fda8a0cac6af",
+   "link": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/10/ai-job-disruption-could-be-higher-eds-moment-shine",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "AI Job Disruption Could Be Higher Ed’s Moment to Shine",
+   "date": "2026-12-10T08:00:00+00:00",
+   "rating": 6.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "ef8d0a58d3d6",
+   "link": "https://www.insidehighered.com/opinion/views/2026/12/10/bigger-role-graduate-school-opinion",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "A Bigger Role for the Graduate School",
+   "date": "2026-12-10T08:00:00+00:00",
+   "rating": 6.0,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "79fe359adf20",
+   "link": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/10/building-academic-programs-around-student-mobility",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "Transfer by Design",
+   "date": "2026-12-10T08:00:00+00:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "6e72e7e8bc6f",
+   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/10/texas-ag-paxton-makes-last-push-end-daca-nationwide",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "Texas AG Paxton Seeks to End DACA Nationwide",
+   "date": "2026-12-10T08:00:00+00:00",
+   "rating": 8.0,
+   "timely": 1,
+   "tier": "top"
   }
  ],
- "since_fact": 10,
- "next_post_at": "2026-12-10T08:49:49+00:00",
+ "since_fact": 11,
+ "next_post_at": "2026-12-11T03:03:27+00:00",
  "recent": [
-  {
-   "title": "More U.K. Universities End Turnitin Contracts as Concerns Mount",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "Drug target could block brain inflammation linked to Alzheimer’s and Parkinson’s",
    "outlet": "ScienceDaily"
@@ -4056,14 +4227,18 @@
   {
    "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
    "outlet": "NASA"
+  },
+  {
+   "title": "UK and China sign five-year education pact as Powell heads to Beijing",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "ICEF Monitor",
   "The PIE News",
   "The PIE News",
-  "NASA"
+  "NASA",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-05T04:38:03+00:00",
