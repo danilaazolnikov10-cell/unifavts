@@ -2597,7 +2597,47 @@
   "f1f1de772d4e",
   "64df6ec645d9",
   "f79924dac34f",
-  "3e6ada449d3e"
+  "3e6ada449d3e",
+  "9f82e71df925",
+  "c8730cd5a661",
+  "ccff616c8b13",
+  "f36de60cdcf9",
+  "615ebd96dfc0",
+  "0eb515f8a4da",
+  "2fc80589fd40",
+  "c537357d5c88",
+  "7323f8f46344",
+  "f07f5d82dc88",
+  "0d37df0cd304",
+  "4a8cb1982fa1",
+  "9362e8f6645b",
+  "08b5e423f605",
+  "483d28afab67",
+  "5fdbd548376c",
+  "5da5767a60c8",
+  "b6eb3b962eac",
+  "8939bfe6927d",
+  "797e47fcaaf5",
+  "a33f0d863b4e",
+  "eff0be95d6ba",
+  "e38876faaafc",
+  "e2073fb23252",
+  "d6cdd79b7c82",
+  "c2535ec05fef",
+  "7fa4b0340397",
+  "0105148a60f0",
+  "7e622507464d",
+  "6372549b903f",
+  "c06bc2d016c9",
+  "bbe1c7a09a57",
+  "eca4472b4454",
+  "45498801eed1",
+  "968109f28c6b",
+  "31c74951dd08",
+  "92e204dc8608",
+  "ea196ac39a58",
+  "d6ade2975119",
+  "007852f6bdfe"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -2877,7 +2917,15 @@
   "University of Kraków",
   "University of Białystok",
   "University of Rzeszów",
-  "University of La Plata"
+  "University of La Plata",
+  "University of Tehran",
+  "Mahidol University",
+  "University of Canberra",
+  "National Cheng Kung University",
+  "Universiti Putra Malaysia",
+  "University of Jaffna",
+  "Universidad Central de Venezuela",
+  "University of the West Indies Open Campus"
  ],
  "pool": [
   {
@@ -3618,24 +3666,42 @@
    "tier": "reserve"
   },
   {
-   "id": "6e72e7e8bc6f",
-   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/10/texas-ag-paxton-makes-last-push-end-daca-nationwide",
-   "outlet": "Inside Higher Ed",
+   "id": "7e622507464d",
+   "link": "https://thepienews.com/ofs-grants-mla-college-degree-awarding-powers/",
+   "outlet": "The PIE News",
    "kind": "admissions",
-   "title": "Texas AG Paxton Seeks to End DACA Nationwide",
-   "date": "2026-12-10T08:00:00+00:00",
-   "rating": 8.0,
-   "timely": 1,
-   "tier": "top"
+   "title": "OfS grants MLA College degree awarding powers",
+   "date": "2026-12-11T16:54:17+00:00",
+   "rating": 8.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "6372549b903f",
+   "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "outlet": "Quanta Magazine",
+   "kind": "science",
+   "title": "The AI Avalanche Continues to Sweep Over Math",
+   "date": "2026-12-11T16:15:03+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "c06bc2d016c9",
+   "link": "https://thepienews.com/waikato-eyes-indias-first-new-zealand-university-campus/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Waikato eyes India’s first New Zealand university campus",
+   "date": "2026-12-11T16:09:13+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 11,
- "next_post_at": "2026-12-12T09:15:11+00:00",
+ "since_fact": 12,
+ "next_post_at": "2026-12-13T02:29:35+00:00",
  "recent": [
-  {
-   "title": "Drug target could block brain inflammation linked to Alzheimer’s and Parkinson’s",
-   "outlet": "ScienceDaily"
-  },
   {
    "title": "UK: Study visa application withdrawals surge amidst new BCA compliance requirements",
    "outlet": "ICEF Monitor"
@@ -4231,14 +4297,18 @@
   {
    "title": "UK and China sign five-year education pact as Powell heads to Beijing",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Texas AG Paxton Seeks to End DACA Nationwide",
+   "outlet": "Inside Higher Ed"
   }
  ],
  "last_outlets": [
-  "ICEF Monitor",
   "The PIE News",
   "The PIE News",
   "NASA",
-  "The PIE News"
+  "The PIE News",
+  "Inside Higher Ed"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
