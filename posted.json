@@ -3830,7 +3830,7 @@
   }
  ],
  "since_fact": 0,
- "next_post_at": "2026-12-14T23:24:10+00:00",
+ "next_post_at": "2026-12-15T16:35:50+00:00",
  "recent": [
   {
    "title": "UK: Study visa application withdrawals surge amidst new BCA compliance requirements",
@@ -4442,7 +4442,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
- "ranking_day": "2026-12-09",
+ "ranking_day": "2026-12-15",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4487,7 +4487,8 @@
   "rise:2026:AS0227",
   "rise:2026:AS0502",
   "grasc:2026:AS0202:Saudi Arabia",
-  "grasc:2026:AS0207:France"
+  "grasc:2026:AS0207:France",
+  "grasc:2026:AS0508:Germany"
  ],
  "profiled": [
   "Rockefeller University",
