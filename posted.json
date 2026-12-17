@@ -2679,9 +2679,49 @@
   "ea0502cca6b5",
   "b93dc359a1c3",
   "eb9fc4da5c55",
-  "dbca27633f25"
+  "dbca27633f25",
+  "a0926a337270",
+  "7a8baa093bfc",
+  "3eea6106caa9",
+  "744a32e34a16",
+  "9be98fd73555",
+  "6daed86758c1",
+  "70e35e507419",
+  "d02f760883eb",
+  "1d892bd33be8",
+  "de49e2f61cc0",
+  "c97da96b5f8c",
+  "da331151e662",
+  "286c710c99cc",
+  "1e76010cf9b2",
+  "d4cf7503b647",
+  "3b15f84b6694",
+  "a37920c92225",
+  "f38bda2d223d",
+  "c2431685fe9b",
+  "24080b997c78",
+  "e5d3209b7348",
+  "8b93f40c120b",
+  "d5beb6439dbc",
+  "b1c23290e0d8",
+  "d1f6ced680c1",
+  "466db88afb32",
+  "416c45f61a52",
+  "c06be567955a",
+  "bcdb4f8c6ec8",
+  "eafd6274c553",
+  "116f95969a9f",
+  "393a1dfb06fd",
+  "fdf766723054",
+  "31da83a75f36",
+  "f7a566d27168",
+  "f539c31fd319",
+  "bf26a1bbc6b3",
+  "1d49b1de8f01",
+  "4f1f9cb32488",
+  "15169274752b"
  ],
- "last_kind": "fact",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3827,15 +3867,77 @@
    "rating": 6.0,
    "timely": 1,
    "tier": "reserve"
+  },
+  {
+   "id": "d4cf7503b647",
+   "link": "https://thepienews.com/playing-the-long-game-why-investing-in-international-education-still-makes-sense-in-a-difficult-market/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Playing the long game: why investing in international education still makes sense in a difficult market",
+   "date": "2026-12-16T15:53:33+00:00",
+   "rating": 8.4,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "f38bda2d223d",
+   "link": "https://thepienews.com/uk-sector-urged-to-unite-as-bca-squeeze-bites/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "UK sector urged to unite as BCA squeeze bites",
+   "date": "2026-12-16T14:08:20+00:00",
+   "rating": 8.4,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "24080b997c78",
+   "link": "https://thepienews.com/finland-to-tie-student-residence-permits-to-language-proficiency/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Finland to tie student residence permits to language proficiency",
+   "date": "2026-12-16T13:44:24+00:00",
+   "rating": 8.4,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "116f95969a9f",
+   "link": "https://thepienews.com/australia-overhauls-skilled-migration-points-test/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Australia overhauls skilled migration points test",
+   "date": "2026-12-16T11:29:07+00:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "fdf766723054",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+   "date": "2026-12-16T06:12:40-05:00",
+   "rating": 7.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "4f1f9cb32488",
+   "link": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "SUNY Moves to Protect Learning in the AI Era",
+   "date": "2026-12-16T08:00:00+00:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 0,
- "next_post_at": "2026-12-16T18:56:57+00:00",
+ "since_fact": 1,
+ "next_post_at": "2026-12-17T02:18:34+00:00",
  "recent": [
-  {
-   "title": "UK: Study visa application withdrawals surge amidst new BCA compliance requirements",
-   "outlet": "ICEF Monitor"
-  },
   {
    "title": "Liverpool’s mayor opens Bengaluru campus",
    "outlet": "The PIE News"
@@ -4431,14 +4533,18 @@
   {
    "title": "Texas AG Paxton Seeks to End DACA Nationwide",
    "outlet": "Inside Higher Ed"
+  },
+  {
+   "title": "US: State Department warns of longer visa processing times",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "NASA",
   "The PIE News",
   "Inside Higher Ed",
-  "Википедия"
+  "Википедия",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
