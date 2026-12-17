@@ -3936,7 +3936,7 @@
   }
  ],
  "since_fact": 1,
- "next_post_at": "2026-12-17T14:06:47+00:00",
+ "next_post_at": "2026-12-17T19:09:50+00:00",
  "recent": [
   {
    "title": "Liverpool’s mayor opens Bengaluru campus",
@@ -4548,7 +4548,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
- "ranking_day": "2026-12-16",
+ "ranking_day": "2026-12-17",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4595,7 +4595,8 @@
   "grasc:2026:AS0202:Saudi Arabia",
   "grasc:2026:AS0207:France",
   "grasc:2026:AS0508:Germany",
-  "the_europe"
+  "the_europe",
+  "arwuc:2026:Brazil"
  ],
  "profiled": [
   "Rockefeller University",
