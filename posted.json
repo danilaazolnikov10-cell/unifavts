@@ -2719,9 +2719,50 @@
   "bf26a1bbc6b3",
   "1d49b1de8f01",
   "4f1f9cb32488",
-  "15169274752b"
+  "15169274752b",
+  "024c88b8d64d",
+  "929a7013fb24",
+  "5f3d1df45bc7",
+  "261f09340a5b",
+  "59a6ef9dd3de",
+  "a34ccb8ae518",
+  "43560fdc0124",
+  "542a232debca",
+  "c2ad49231e8f",
+  "07a98bd12436",
+  "6647ef55655b",
+  "afcb31c659e0",
+  "bafb0da70b58",
+  "e908bff3ccb7",
+  "152851dd811c",
+  "70c82f599921",
+  "5e5bc4edaa61",
+  "16338c7edf9d",
+  "4349a8f51f50",
+  "ae2ead4d76a3",
+  "e96349621c94",
+  "ae85e8ca46ca",
+  "8d0104ffdf42",
+  "256b76e9a4fd",
+  "bfa0df4f31fc",
+  "66bdf5fc48b4",
+  "426938a69b56",
+  "be425a25f4ee",
+  "0b3edcc11b99",
+  "8c4cb0c89616",
+  "1efdc194b27f",
+  "1190a10245c9",
+  "e19b2ae6baff",
+  "a8d11f263703",
+  "66c9475508b1",
+  "a96973948d7b",
+  "b520a24ca34e",
+  "a424d72a9e68",
+  "f6bcb487265c",
+  "af394505d5e3",
+  "92179a827a0f"
  ],
- "last_kind": "admissions",
+ "last_kind": "science",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3010,28 +3051,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "d5212f1a926d",
-   "link": "https://thepienews.com/tighter-compliance-not-tactic-to-manage-international-student-numbers-says-uk-home-office/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Tighter compliance not tactic to manage international student numbers, says UK Home Office",
-   "date": "2026-11-16T16:26:11+00:00",
-   "rating": 7.3,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "f15ba9f0eff3",
-   "link": "https://www.insidehighered.com/news/government/science-research-policy/2026/11/16/nsf-may-finally-get-director-will-anything",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "NSF May Finally Get a Director. It’s Unclear What That Would Change.",
-   "date": "2026-11-16T08:00:00+00:00",
-   "rating": 6.6,
-   "timely": 1,
-   "tier": "reserve"
-  },
   {
    "id": "63e33b4081ff",
    "link": "https://www.technologyreview.com/2026/11/17/1148049/roundtables-inside-the-quest-for-cognitive-immortality/",
@@ -3933,15 +3952,132 @@
    "rating": 6.5,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "261f09340a5b",
+   "link": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026/",
+   "outlet": "ICEF Monitor",
+   "kind": "admissions",
+   "title": "Year in review: What we learned in 2026",
+   "date": "2026-12-17T19:30:17+00:00",
+   "rating": 8.4,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "59a6ef9dd3de",
+   "link": "https://monitor.icef.com/2026/12/icef-podcast-the-outlook-for-international-student-recruitment-in-2027/",
+   "outlet": "ICEF Monitor",
+   "kind": "admissions",
+   "title": "ICEF Podcast: The outlook for international student recruitment in 2027",
+   "date": "2026-12-17T19:06:21+00:00",
+   "rating": 7.9,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "542a232debca",
+   "link": "https://thepienews.com/south-korea-may-bar-students-with-limited-korean-from-part-time-work/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "South Korea may bar students with limited Korean from part-time work",
+   "date": "2026-12-17T18:03:17+00:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "07a98bd12436",
+   "link": "https://monitor.icef.com/2026/12/is-china-at-the-forefront-of-a-whole-new-era-in-international-education/",
+   "outlet": "ICEF Monitor",
+   "kind": "admissions",
+   "title": "Is China at the forefront of a whole new era in international education?",
+   "date": "2026-12-17T17:10:18+00:00",
+   "rating": 7.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "bafb0da70b58",
+   "link": "https://thepienews.com/canada-and-india-sign-mobility-pact-as-modi-backs-branch-campuses/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Canada and India sign mobility pact as Modi backs branch campuses",
+   "date": "2026-12-17T15:25:23+00:00",
+   "rating": 8.4,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "5e5bc4edaa61",
+   "link": "https://thepienews.com/erasmus-return-a-chance-to-close-study-abroad-class-gap-says-british-council/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Erasmus+ return a chance to close study abroad class gap, says British Council",
+   "date": "2026-12-17T13:00:52+00:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "bfa0df4f31fc",
+   "link": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
+   "date": "2026-12-17T08:00:00+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "be425a25f4ee",
+   "link": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "Evaluating Workforce Pell’s First Months",
+   "date": "2026-12-17T08:00:00+00:00",
+   "rating": 6.0,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "e19b2ae6baff",
+   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "College Transparency Act Passes the Senate",
+   "date": "2026-12-17T08:00:00+00:00",
+   "rating": 7.9,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "b520a24ca34e",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+   "date": "2026-12-17T00:50:58-05:00",
+   "rating": 6.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "92179a827a0f",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+   "date": "2026-12-16T21:57:16-05:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 1,
- "next_post_at": "2026-12-17T19:09:50+00:00",
+ "since_fact": 2,
+ "next_post_at": "2026-12-18T00:09:05+00:00",
  "recent": [
-  {
-   "title": "Liverpool’s mayor opens Bengaluru campus",
-   "outlet": "The PIE News"
-  },
   {
    "title": "Calculus Is an Admissions Barrier—Even for Students Who Weren’t Offered It",
    "outlet": "Inside Higher Ed"
@@ -4537,14 +4673,18 @@
   {
    "title": "US: State Department warns of longer visa processing times",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "outlet": "MIT Technology Review"
   }
  ],
  "last_outlets": [
-  "NASA",
   "The PIE News",
   "Inside Higher Ed",
   "Википедия",
-  "The PIE News"
+  "The PIE News",
+  "MIT Technology Review"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
