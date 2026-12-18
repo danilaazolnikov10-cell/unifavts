@@ -4173,7 +4173,7 @@
   }
  ],
  "since_fact": 3,
- "next_post_at": "2026-12-18T07:46:35+00:00",
+ "next_post_at": "2026-12-18T14:39:39+00:00",
  "recent": [
   {
    "title": "Google's Quantum Computer Just Achieved a Major Breakthrough With 'Magic States'",
@@ -4909,7 +4909,7 @@
  ],
  "article_day": "2026-12-18",
  "deadlines_week": "2026-51",
- "poll_day": "2026-11-28",
+ "poll_day": "2026-12-18",
  "poll_hist": [
   "p_country",
   "p_main",
@@ -4942,7 +4942,8 @@
   "quiz:Peking University|University of Illinois Urbana, Champaign|University of Zurich",
   "quiz:Heidelberg University|The University of Texas MD Anderson Cancer Center|Tsinghua University",
   "q_oldest",
-  "quiz:City University of Hong Kong|The University of Texas at Austin|University of California, San Francisco"
+  "quiz:City University of Hong Kong|The University of Texas at Austin|University of California, San Francisco",
+  "q_sat"
  ],
  "tips_day": "2026-11-12",
  "tips_hist": [
