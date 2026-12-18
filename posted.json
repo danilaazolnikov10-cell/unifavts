@@ -2791,7 +2791,47 @@
   "5a971145a079",
   "bc276dbaac5b",
   "d9435b160c23",
-  "35a52c15b111"
+  "35a52c15b111",
+  "7354a471425f",
+  "66202e29b133",
+  "49192e3bcbb2",
+  "51ed0d5ecf9a",
+  "bd06be6a626a",
+  "eb5088ee6aed",
+  "721a690e87ab",
+  "ed5c71733373",
+  "f2024043651c",
+  "e251c155773d",
+  "496fab182952",
+  "a2882a89d3af",
+  "9d876c240ddd",
+  "fd7e4a67240a",
+  "630e495de361",
+  "153c48c22695",
+  "223864660bd3",
+  "ce806934bbe6",
+  "7db2678ac11e",
+  "927f00e688e8",
+  "a29e16f099b6",
+  "92ef0a24971d",
+  "dadff123cfc4",
+  "84feed6a229a",
+  "52e1dde8fb50",
+  "d5e288899dd1",
+  "6c0f5ffbbce0",
+  "687bc979a324",
+  "3d5dbc7f49e8",
+  "a0a5386bdd58",
+  "4bf5f886b2e8",
+  "285865882732",
+  "982092575702",
+  "290377674cee",
+  "5b4394a72361",
+  "311db1abdecb",
+  "3acef6eb281e",
+  "b5cf63201580",
+  "65982424f837",
+  "8e7df53429ea"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3082,28 +3122,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "63e33b4081ff",
-   "link": "https://www.technologyreview.com/2026/11/17/1148049/roundtables-inside-the-quest-for-cognitive-immortality/",
-   "outlet": "MIT Technology Review",
-   "kind": "science",
-   "title": "Roundtables: Inside the Quest for Cognitive Immortality",
-   "date": "2026-11-17T18:46:47+00:00",
-   "rating": 6.5,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "d7cfc27ad1e5",
-   "link": "https://thepienews.com/hong-kong-takes-three-of-asias-top-five-places-in-qs-university-rankings/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Hong Kong takes three of Asia’s top five places in QS university rankings",
-   "date": "2026-11-17T11:49:28+00:00",
-   "rating": 7.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "69bbe9808d15",
    "link": "https://thepienews.com/independent-he-grows-as-minister-signals-enormous-opportunities/",
@@ -3894,7 +3912,7 @@
    "date": "2026-12-14T05:00:00-05:00",
    "rating": 7.0,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
   },
   {
    "id": "dccf8881529a",
@@ -4170,15 +4188,55 @@
    "rating": 6.5,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "ed5c71733373",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "outlet": "NASA",
+   "kind": "science",
+   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+   "date": "2026-12-18T16:56:28+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "84feed6a229a",
+   "link": "https://thepienews.com/the-home-office-has-lost-its-rag-on-compliance/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "The Home Office has lost its RAG on compliance",
+   "date": "2026-12-18T11:47:23+00:00",
+   "rating": 8.6,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "290377674cee",
+   "link": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
+   "date": "2026-12-18T08:00:00+00:00",
+   "rating": 7.0,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "65982424f837",
+   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "State Says Florida Colleges Must Remain Neutral on Politics, Social Issues",
+   "date": "2026-12-18T08:00:00+00:00",
+   "rating": 6.0,
+   "timely": 1,
+   "tier": "reserve"
   }
  ],
- "since_fact": 3,
- "next_post_at": "2026-12-18T19:24:08+00:00",
+ "since_fact": 4,
+ "next_post_at": "2026-12-18T23:50:20+00:00",
  "recent": [
-  {
-   "title": "Google's Quantum Computer Just Achieved a Major Breakthrough With 'Magic States'",
-   "outlet": "ScienceAlert"
-  },
   {
    "title": "This implant can restore sight for patients with macular degeneration",
    "outlet": "MIT Technology Review"
@@ -4774,14 +4832,18 @@
   {
    "title": "Canada and India sign mobility pact as Modi backs branch campuses",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships",
+   "outlet": "Inside Higher Ed"
   }
  ],
  "last_outlets": [
-  "Inside Higher Ed",
   "Википедия",
   "The PIE News",
   "MIT Technology Review",
-  "The PIE News"
+  "The PIE News",
+  "Inside Higher Ed"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
