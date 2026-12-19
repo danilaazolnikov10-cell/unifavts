@@ -4239,7 +4239,7 @@
   }
  ],
  "since_fact": 5,
- "next_post_at": "2026-12-19T07:29:36+00:00",
+ "next_post_at": "2026-12-19T13:32:37+00:00",
  "recent": [
   {
    "title": "Remote or in person, assessments must be secure, fair and able to stand up to scrutiny",
@@ -4850,7 +4850,7 @@
   "The PIE News"
  ],
  "arwu_year": 2026,
- "arwu_year_at": "2026-12-12T08:49:59+00:00",
+ "arwu_year_at": "2026-12-19T13:09:28+00:00",
  "ranking_day": "2026-12-18",
  "rank_hist": [
   "arwus:2026:0",
@@ -4977,7 +4977,7 @@
  ],
  "article_day": "2026-12-19",
  "deadlines_week": "2026-51",
- "poll_day": "2026-12-18",
+ "poll_day": "2026-12-19",
  "poll_hist": [
   "p_country",
   "p_main",
@@ -5011,7 +5011,8 @@
   "quiz:Heidelberg University|The University of Texas MD Anderson Cancer Center|Tsinghua University",
   "q_oldest",
   "quiz:City University of Hong Kong|The University of Texas at Austin|University of California, San Francisco",
-  "q_sat"
+  "q_sat",
+  "quiz:Southeast University|The University of Manchester|University of Texas Southwestern Medical Center"
  ],
  "tips_day": "2026-11-12",
  "tips_hist": [
