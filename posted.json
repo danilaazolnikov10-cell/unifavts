@@ -2846,7 +2846,18 @@
   "aca02b2cd981",
   "8221e6c90816",
   "41b5248342af",
-  "4ab73114023f"
+  "4ab73114023f",
+  "1045984aca7c",
+  "63457d67512c",
+  "723b04db0dca",
+  "03e7280b6fb8",
+  "ebcb29a0785a",
+  "74ab0f7bf73c",
+  "a04ae13b838e",
+  "5e09d106f59b",
+  "cca250e66ff8",
+  "f6aa6395ef27",
+  "e4828267e9df"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3137,39 +3148,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "69bbe9808d15",
-   "link": "https://thepienews.com/independent-he-grows-as-minister-signals-enormous-opportunities/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Independent HE grows as minister signals “enormous opportunities”",
-   "date": "2026-11-18T16:44:05+00:00",
-   "rating": 6.5,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "d6d7c9810020",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261116023358.htm",
-   "outlet": "ScienceDaily",
-   "kind": "science",
-   "title": "New discovery reveals what may be holding back room-temperature superconductors",
-   "date": "2026-11-18T07:16:46-05:00",
-   "rating": 6.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "f9401287c2ce",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
-   "outlet": "ScienceDaily",
-   "kind": "science",
-   "title": "MIT discovers that aging weakens the brain’s nighttime cleaning system",
-   "date": "2026-11-18T07:06:44-05:00",
-   "rating": 6.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "0211446d57a5",
    "link": "https://thepienews.com/former-bmi-founders-launch-new-international-education-events-company/",
@@ -4095,17 +4073,6 @@
    "tier": "reserve"
   },
   {
-   "id": "e19b2ae6baff",
-   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "College Transparency Act Passes the Senate",
-   "date": "2026-12-17T08:00:00+00:00",
-   "rating": 7.9,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "b520a24ca34e",
    "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
    "outlet": "ScienceDaily",
@@ -4238,13 +4205,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 5,
- "next_post_at": "2026-12-19T18:01:48+00:00",
+ "since_fact": 6,
+ "next_post_at": "2026-12-19T21:38:22+00:00",
  "recent": [
-  {
-   "title": "Remote or in person, assessments must be secure, fair and able to stand up to scrutiny",
-   "outlet": "The PIE News"
-  },
   {
    "title": "Unis urged to build deeper international partnerships amid geopolitical uncertainty",
    "outlet": "The PIE News"
@@ -4840,14 +4803,18 @@
   {
    "title": "The Home Office has lost its RAG on compliance",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "College Transparency Act Passes the Senate",
+   "outlet": "Inside Higher Ed"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "MIT Technology Review",
   "The PIE News",
   "Inside Higher Ed",
-  "The PIE News"
+  "The PIE News",
+  "Inside Higher Ed"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
