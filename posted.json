@@ -327,7 +327,8 @@
   "University of Rzeszów",
   "University of Wrocław",
   "University of La Plata",
-  "National Cheng Kung University"
+  "National Cheng Kung University",
+  "University of Tehran"
  ],
  "seen": [
   "741cd072e273",
@@ -2857,9 +2858,10 @@
   "5e09d106f59b",
   "cca250e66ff8",
   "f6aa6395ef27",
-  "e4828267e9df"
+  "e4828267e9df",
+  "9044ae9d6ae6"
  ],
- "last_kind": "admissions",
+ "last_kind": "fact",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3211,17 +3213,6 @@
    "title": "Shoolini and Edinburgh partner on engineering degrees across India and the UK",
    "date": "2026-11-19T05:30:00+00:00",
    "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "79a7e2d0cf50",
-   "link": "https://www.highereddive.com/news/passhe-moves-to-close-commonwealth-universitys-mansfield-campus/875127/",
-   "outlet": "Higher Ed Dive",
-   "kind": "admissions",
-   "title": "PASSHE moves to close Commonwealth University’s Mansfield campus",
-   "date": "2026-11-18T16:18:04-05:00",
-   "rating": 6.0,
    "timely": 0,
    "tier": "reserve"
   },
@@ -4205,8 +4196,8 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 6,
- "next_post_at": "2026-12-19T21:38:22+00:00",
+ "since_fact": 0,
+ "next_post_at": "2026-12-20T01:01:37+00:00",
  "recent": [
   {
    "title": "Unis urged to build deeper international partnerships amid geopolitical uncertainty",
@@ -4810,11 +4801,11 @@
   }
  ],
  "last_outlets": [
-  "MIT Technology Review",
   "The PIE News",
   "Inside Higher Ed",
   "The PIE News",
-  "Inside Higher Ed"
+  "Inside Higher Ed",
+  "Википедия"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
