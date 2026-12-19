@@ -2831,7 +2831,22 @@
   "3acef6eb281e",
   "b5cf63201580",
   "65982424f837",
-  "8e7df53429ea"
+  "8e7df53429ea",
+  "ad3cfad87fc2",
+  "f993f4b72eda",
+  "b563a93488be",
+  "b8bbf3f41e8d",
+  "7c916fde3616",
+  "2e882446d967",
+  "07ee247a4e10",
+  "aabadf5cdeaf",
+  "373974405aa2",
+  "32cac11c6c97",
+  "37ea5d43a887",
+  "aca02b2cd981",
+  "8221e6c90816",
+  "41b5248342af",
+  "4ab73114023f"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -4201,17 +4216,6 @@
    "tier": "reserve"
   },
   {
-   "id": "84feed6a229a",
-   "link": "https://thepienews.com/the-home-office-has-lost-its-rag-on-compliance/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "The Home Office has lost its RAG on compliance",
-   "date": "2026-12-18T11:47:23+00:00",
-   "rating": 8.6,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "290377674cee",
    "link": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
    "outlet": "Inside Higher Ed",
@@ -4234,13 +4238,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 4,
- "next_post_at": "2026-12-18T23:50:20+00:00",
+ "since_fact": 5,
+ "next_post_at": "2026-12-19T03:31:38+00:00",
  "recent": [
-  {
-   "title": "This implant can restore sight for patients with macular degeneration",
-   "outlet": "MIT Technology Review"
-  },
   {
    "title": "Remote or in person, assessments must be secure, fair and able to stand up to scrutiny",
    "outlet": "The PIE News"
@@ -4836,14 +4836,18 @@
   {
    "title": "‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships",
    "outlet": "Inside Higher Ed"
+  },
+  {
+   "title": "The Home Office has lost its RAG on compliance",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "Википедия",
   "The PIE News",
   "MIT Technology Review",
   "The PIE News",
-  "Inside Higher Ed"
+  "Inside Higher Ed",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-12T08:49:59+00:00",
