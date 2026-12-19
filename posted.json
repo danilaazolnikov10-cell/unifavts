@@ -4239,7 +4239,7 @@
   }
  ],
  "since_fact": 5,
- "next_post_at": "2026-12-19T13:32:37+00:00",
+ "next_post_at": "2026-12-19T18:01:48+00:00",
  "recent": [
   {
    "title": "Remote or in person, assessments must be secure, fair and able to stand up to scrutiny",
@@ -4851,7 +4851,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
- "ranking_day": "2026-12-18",
+ "ranking_day": "2026-12-19",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4900,7 +4900,8 @@
   "grasc:2026:AS0508:Germany",
   "the_europe",
   "arwuc:2026:Brazil",
-  "gras:2026:AS0213"
+  "gras:2026:AS0213",
+  "arwuc:2026:India"
  ],
  "profiled": [
   "Rockefeller University",
