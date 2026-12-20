@@ -4187,7 +4187,7 @@
   }
  ],
  "since_fact": 1,
- "next_post_at": "2026-12-20T08:50:09+00:00",
+ "next_post_at": "2026-12-20T15:12:07+00:00",
  "recent": [
   {
    "title": "What if international student recruitment started with graduate success?",
@@ -4927,7 +4927,7 @@
  ],
  "article_day": "2026-12-20",
  "deadlines_week": "2026-51",
- "poll_day": "2026-12-19",
+ "poll_day": "2026-12-20",
  "poll_hist": [
   "p_country",
   "p_main",
@@ -4962,7 +4962,8 @@
   "q_oldest",
   "quiz:City University of Hong Kong|The University of Texas at Austin|University of California, San Francisco",
   "q_sat",
-  "quiz:Southeast University|The University of Manchester|University of Texas Southwestern Medical Center"
+  "quiz:Southeast University|The University of Manchester|University of Texas Southwestern Medical Center",
+  "quiz:Harvard University|Rockefeller University|Sichuan University"
  ],
  "tips_day": "2026-11-12",
  "tips_hist": [
