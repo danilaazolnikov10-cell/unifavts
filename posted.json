@@ -2859,9 +2859,10 @@
   "cca250e66ff8",
   "f6aa6395ef27",
   "e4828267e9df",
-  "9044ae9d6ae6"
+  "9044ae9d6ae6",
+  "335cccdf93fb"
  ],
- "last_kind": "fact",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3921,17 +3922,6 @@
    "tier": "reserve"
   },
   {
-   "id": "d4cf7503b647",
-   "link": "https://thepienews.com/playing-the-long-game-why-investing-in-international-education-still-makes-sense-in-a-difficult-market/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Playing the long game: why investing in international education still makes sense in a difficult market",
-   "date": "2026-12-16T15:53:33+00:00",
-   "rating": 8.4,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "f38bda2d223d",
    "link": "https://thepienews.com/uk-sector-urged-to-unite-as-bca-squeeze-bites/",
    "outlet": "The PIE News",
@@ -4196,13 +4186,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 0,
- "next_post_at": "2026-12-20T01:01:37+00:00",
+ "since_fact": 1,
+ "next_post_at": "2026-12-20T03:27:44+00:00",
  "recent": [
-  {
-   "title": "Unis urged to build deeper international partnerships amid geopolitical uncertainty",
-   "outlet": "The PIE News"
-  },
   {
    "title": "What if international student recruitment started with graduate success?",
    "outlet": "ICEF Monitor"
@@ -4798,14 +4784,18 @@
   {
    "title": "College Transparency Act Passes the Senate",
    "outlet": "Inside Higher Ed"
+  },
+  {
+   "title": "Playing the long game: why investing in international education still makes sense in a difficult market",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "Inside Higher Ed",
   "The PIE News",
   "Inside Higher Ed",
-  "Википедия"
+  "Википедия",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
