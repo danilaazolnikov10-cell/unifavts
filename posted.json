@@ -2860,7 +2860,16 @@
   "f6aa6395ef27",
   "e4828267e9df",
   "9044ae9d6ae6",
-  "335cccdf93fb"
+  "335cccdf93fb",
+  "23fdde2a8e69",
+  "5f8c92762ba3",
+  "6f4238681902",
+  "46767de1fb28",
+  "019e99dac87d",
+  "5d4b0517e071",
+  "51c4a5c44c6e",
+  "a87d5149a9e3",
+  "eea94a2c58bf"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3151,72 +3160,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "0211446d57a5",
-   "link": "https://thepienews.com/former-bmi-founders-launch-new-international-education-events-company/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Former BMI founders launch new international education events company",
-   "date": "2026-11-19T18:03:20+00:00",
-   "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "a28849f44b1f",
-   "link": "https://thepienews.com/what-the-cpt-dispute-reveals-about-the-promise-of-a-us-education/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "What the CPT dispute reveals about the promise of a US education",
-   "date": "2026-11-19T17:56:14+00:00",
-   "rating": 7.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "fb8fc283801a",
-   "link": "https://thepienews.com/home-office-has-hung-together-all-uk-unis-think-tank-warns/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Home Office has “hung together” all UK unis, think tank warns",
-   "date": "2026-11-19T17:42:55+00:00",
-   "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "acf1fa3f77ee",
-   "link": "https://www.insidehighered.com/news/admissions/traditional-age/2026/11/19/will-more-international-students-enroll-next-year",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "Will More International Students Enroll Next Year?",
-   "date": "2026-11-19T08:00:00+00:00",
-   "rating": 6.9,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "c1a94137cff8",
-   "link": "https://www.insidehighered.com/news/admissions/adult-post-traditional/2026/11/19/more-million-stop-outs-returned-school-2024-25",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "More Than a Million Stop-Outs Returned to School in 2024–25",
-   "date": "2026-11-19T08:00:00+00:00",
-   "rating": 6.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "ebc23be71f87",
-   "link": "https://thepienews.com/shoolini-and-edinburgh-partner-on-engineering-degrees-across-india-and-the-uk/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Shoolini and Edinburgh partner on engineering degrees across India and the UK",
-   "date": "2026-11-19T05:30:00+00:00",
-   "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "ce0488e4a493",
    "link": "https://www.sciencenews.org/article/super-el-nino-historic-effect-hurricane",
@@ -3930,7 +3873,7 @@
    "date": "2026-12-16T14:08:20+00:00",
    "rating": 8.4,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
   },
   {
    "id": "24080b997c78",
@@ -3941,7 +3884,7 @@
    "date": "2026-12-16T13:44:24+00:00",
    "rating": 8.4,
    "timely": 1,
-   "tier": "top"
+   "tier": "reserve"
   },
   {
    "id": "116f95969a9f",
@@ -4164,17 +4107,6 @@
    "tier": "reserve"
   },
   {
-   "id": "290377674cee",
-   "link": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
-   "date": "2026-12-18T08:00:00+00:00",
-   "rating": 7.0,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "65982424f837",
    "link": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
    "outlet": "Inside Higher Ed",
@@ -4186,13 +4118,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 1,
- "next_post_at": "2026-12-20T19:27:22+00:00",
+ "since_fact": 2,
+ "next_post_at": "2026-12-20T23:33:57+00:00",
  "recent": [
-  {
-   "title": "What if international student recruitment started with graduate success?",
-   "outlet": "ICEF Monitor"
-  },
   {
    "title": "Telangana courts international campuses for ‘Future City’",
    "outlet": "The PIE News"
@@ -4788,14 +4716,18 @@
   {
    "title": "Playing the long game: why investing in international education still makes sense in a difficult market",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
+   "outlet": "Inside Higher Ed"
   }
  ],
  "last_outlets": [
-  "Inside Higher Ed",
   "The PIE News",
   "Inside Higher Ed",
   "Википедия",
-  "The PIE News"
+  "The PIE News",
+  "Inside Higher Ed"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
