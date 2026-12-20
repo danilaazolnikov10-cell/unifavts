@@ -4187,7 +4187,7 @@
   }
  ],
  "since_fact": 1,
- "next_post_at": "2026-12-20T15:12:07+00:00",
+ "next_post_at": "2026-12-20T19:27:22+00:00",
  "recent": [
   {
    "title": "What if international student recruitment started with graduate success?",
@@ -4799,7 +4799,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
- "ranking_day": "2026-12-19",
+ "ranking_day": "2026-12-20",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4849,7 +4849,8 @@
   "the_europe",
   "arwuc:2026:Brazil",
   "gras:2026:AS0213",
-  "arwuc:2026:India"
+  "arwuc:2026:India",
+  "gras:2026:AS0212"
  ],
  "profiled": [
   "Rockefeller University",
