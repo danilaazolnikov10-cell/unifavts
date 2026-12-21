@@ -2871,7 +2871,48 @@
   "a87d5149a9e3",
   "eea94a2c58bf",
   "5f9ee0e15882",
-  "d9e89eec2efe"
+  "d9e89eec2efe",
+  "717fa5069c5d",
+  "bd01c2ae5899",
+  "ded737b2329a",
+  "902666763456",
+  "29afdc24d294",
+  "84623eb01d31",
+  "3139b81164b9",
+  "7ecca652a1ae",
+  "9c60b82d8920",
+  "5d589a2e6ed1",
+  "d0bc4e729d88",
+  "c2511438a581",
+  "45a6ab484b57",
+  "cd26634db525",
+  "7d18bd3a050a",
+  "46ecc40a7dd3",
+  "5c8aba9ba5ff",
+  "2fdaa7906030",
+  "95200409b4f5",
+  "53219799b96b",
+  "7486e2e8230c",
+  "789f757b7088",
+  "eec6457a0fcb",
+  "2c07b5e8cb42",
+  "1d80030fa08c",
+  "b5e61cbd7d95",
+  "eab4d5033cfd",
+  "018a55fb9fb1",
+  "089674a87485",
+  "8714c686048f",
+  "21e144a1a394",
+  "92a15eaca05a",
+  "5072b3609af0",
+  "d53974563860",
+  "8e9bdfb2b3ac",
+  "49750677b513",
+  "ac9e7a335667",
+  "77f6f16cf7b2",
+  "60a6087441d6",
+  "1c40985d0542",
+  "ada98ff0ad61"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3162,83 +3203,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "ce0488e4a493",
-   "link": "https://www.sciencenews.org/article/super-el-nino-historic-effect-hurricane",
-   "outlet": "Science News",
-   "kind": "science",
-   "title": "This year’s El Niño is unlike any other on record",
-   "date": "2026-11-20T21:00:00+00:00",
-   "rating": 6.0,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "01449c61c8b8",
-   "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-   "outlet": "MIT Technology Review",
-   "kind": "science",
-   "title": "The most misunderstood graph in AI just got a major update",
-   "date": "2026-11-20T18:15:15+00:00",
-   "rating": 6.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "1f7371d321a7",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm",
-   "outlet": "ScienceDaily",
-   "kind": "science",
-   "title": "Scientists turn Moon dust into LEGO-like bricks for future lunar bases",
-   "date": "2026-11-20T07:34:56-05:00",
-   "rating": 6.5,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "6fb6c5dbfecc",
-   "link": "https://www.insidehighered.com/news/admissions/graduate/2026/11/20/latest-law-school-data-shows-20-year-low-acceptance-rate",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "Latest Law School Data Shows Lowest Acceptance Rate Since 2006",
-   "date": "2026-11-20T08:00:00+00:00",
-   "rating": 6.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "c7d082a2fae2",
-   "link": "https://www.insidehighered.com/news/governance/accreditation/2026/11/20/how-will-trumps-new-rule-change-programmatic-accreditation",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "New Rule Changes the Future of Programmatic Accreditation",
-   "date": "2026-11-20T08:00:00+00:00",
-   "rating": 6.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "0f9423ccc016",
-   "link": "https://www.sciencealert.com/physicists-propose-a-hidden-periodic-table-of-dark-matter",
-   "outlet": "ScienceAlert",
-   "kind": "science",
-   "title": "Physicists Propose a Hidden Periodic Table of Dark Matter",
-   "date": "2026-11-20T06:00:00+00:00",
-   "rating": 6.2,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "47da8a8df212",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261118065531.htm",
-   "outlet": "ScienceDaily",
-   "kind": "science",
-   "title": "A 3-million-year-old child just made human evolution far more complicated",
-   "date": "2026-11-19T22:17:52-05:00",
-   "rating": 6.1,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "5ecf837b9719",
    "link": "https://thepienews.com/universities-urged-to-rethink-expansion-at-going-global-2026/",
@@ -4107,15 +4071,77 @@
    "rating": 6.0,
    "timely": 1,
    "tier": "reserve"
+  },
+  {
+   "id": "84623eb01d31",
+   "link": "https://www.highereddive.com/news/protect-college-sports-act-beats-the-clock-to-clear-the-senate/886509/",
+   "outlet": "Higher Ed Dive",
+   "kind": "admissions",
+   "title": "Protect College Sports Act beats the clock to clear the Senate",
+   "date": "2026-12-21T15:48:20-05:00",
+   "rating": 7.0,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "7ecca652a1ae",
+   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "outlet": "NASA",
+   "kind": "science",
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "date": "2026-12-21T20:25:40+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "9c60b82d8920",
+   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "outlet": "NASA",
+   "kind": "science",
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "date": "2026-12-21T19:56:24+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "7486e2e8230c",
+   "link": "https://thepienews.com/india-and-eu-deepen-research-ties-with-horizon-europe-deal/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "India and EU deepen research ties with Horizon Europe deal",
+   "date": "2026-12-21T12:53:43+00:00",
+   "rating": 7.1,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "eec6457a0fcb",
+   "link": "https://thepienews.com/beech-side-views-new-year-new-thinking-about-international-education/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Beech-side views: new year, new thinking about international education?",
+   "date": "2026-12-21T11:57:27+00:00",
+   "rating": 6.9,
+   "timely": 1,
+   "tier": "reserve"
+  },
+  {
+   "id": "2c07b5e8cb42",
+   "link": "https://thepienews.com/a-call-for-collective-advocacy-in-international-education-in-2027/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "A call for collective advocacy in international education in 2027",
+   "date": "2026-12-21T11:24:59+00:00",
+   "rating": 7.9,
+   "timely": 1,
+   "tier": "top"
   }
  ],
- "since_fact": 3,
- "next_post_at": "2026-12-21T17:36:45+00:00",
+ "since_fact": 4,
+ "next_post_at": "2026-12-22T01:23:08+00:00",
  "recent": [
-  {
-   "title": "When UK compliance changes, who carries the cost of late communication?",
-   "outlet": "The PIE News"
-  },
   {
    "title": "Talent Beyond Borders: changing the narrative around international students – from tuition to talent",
    "outlet": "The PIE News"
@@ -4711,13 +4737,17 @@
   {
    "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Cyprus’s Schengen bid could widen north–south divide for international students",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "Inside Higher Ed",
   "Википедия",
   "The PIE News",
   "Inside Higher Ed",
+  "The PIE News",
   "The PIE News"
  ],
  "arwu_year": 2026,
