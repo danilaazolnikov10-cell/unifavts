@@ -2869,7 +2869,9 @@
   "5d4b0517e071",
   "51c4a5c44c6e",
   "a87d5149a9e3",
-  "eea94a2c58bf"
+  "eea94a2c58bf",
+  "5f9ee0e15882",
+  "d9e89eec2efe"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3443,17 +3445,6 @@
    "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
    "date": "2026-11-30T15:01:29+00:00",
    "rating": 8.4,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "cac880d1f73e",
-   "link": "https://thepienews.com/reform-uk-pledges-to-scrap-graduate-route-scam-if-elected/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
-   "date": "2026-11-30T12:54:00+00:00",
-   "rating": 9.0,
    "timely": 1,
    "tier": "reserve"
   },
@@ -4118,13 +4109,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 2,
- "next_post_at": "2026-12-20T23:33:57+00:00",
+ "since_fact": 3,
+ "next_post_at": "2026-12-21T02:28:08+00:00",
  "recent": [
-  {
-   "title": "Telangana courts international campuses for ‘Future City’",
-   "outlet": "The PIE News"
-  },
   {
    "title": "When UK compliance changes, who carries the cost of late communication?",
    "outlet": "The PIE News"
@@ -4720,14 +4707,18 @@
   {
    "title": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
    "outlet": "Inside Higher Ed"
+  },
+  {
+   "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "Inside Higher Ed",
   "Википедия",
   "The PIE News",
-  "Inside Higher Ed"
+  "Inside Higher Ed",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
