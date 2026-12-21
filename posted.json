@@ -4110,7 +4110,7 @@
   }
  ],
  "since_fact": 3,
- "next_post_at": "2026-12-21T07:50:03+00:00",
+ "next_post_at": "2026-12-21T17:36:45+00:00",
  "recent": [
   {
    "title": "When UK compliance changes, who carries the cost of late communication?",
@@ -4722,7 +4722,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
- "ranking_day": "2026-12-20",
+ "ranking_day": "2026-12-21",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4773,7 +4773,8 @@
   "arwuc:2026:Brazil",
   "gras:2026:AS0213",
   "arwuc:2026:India",
-  "gras:2026:AS0212"
+  "gras:2026:AS0212",
+  "rise:2026:AS0513"
  ],
  "profiled": [
   "Rockefeller University",
