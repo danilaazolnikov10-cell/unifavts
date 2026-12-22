@@ -2912,7 +2912,43 @@
   "77f6f16cf7b2",
   "60a6087441d6",
   "1c40985d0542",
-  "ada98ff0ad61"
+  "ada98ff0ad61",
+  "892ee1f74838",
+  "7f39814c48d0",
+  "36c84cd95dab",
+  "3f40d08ef6d7",
+  "672bfcba4e54",
+  "d738e352e932",
+  "764bc70d842b",
+  "39b7a5de51a5",
+  "64c5b826da71",
+  "a63d4eb14520",
+  "5b236d599932",
+  "c3269dd1edd8",
+  "e7963263b60a",
+  "518b52d197ee",
+  "7897f9fcce77",
+  "9cbfdf17dbf2",
+  "f48bad453e7e",
+  "5de5b6f181d0",
+  "82176aceb5f1",
+  "a9d551013412",
+  "1b41117c8811",
+  "735de7a45236",
+  "454545459dca",
+  "02c4ee198c41",
+  "c2caca0e0eac",
+  "c33f25d5ec64",
+  "edbb519ba5ac",
+  "44326e6a0696",
+  "6c2d31b95e50",
+  "f21c4509821b",
+  "089e725800a5",
+  "9c6d38979381",
+  "1a485c7564cc",
+  "ce62a9e9afe7",
+  "54444c6ff566",
+  "eb90202683fe"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -4137,15 +4173,33 @@
    "rating": 7.9,
    "timely": 1,
    "tier": "top"
+  },
+  {
+   "id": "d738e352e932",
+   "link": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
+   "date": "2026-12-22T19:00:00+00:00",
+   "rating": 7.0,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "5de5b6f181d0",
+   "link": "https://thepienews.com/2026-in-review-the-stories-that-shaped-international-education-in-new-zealand/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "2026 in review: the stories that shaped international education in New Zealand",
+   "date": "2026-12-22T12:52:30+00:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
   }
  ],
- "since_fact": 4,
- "next_post_at": "2026-12-22T18:56:27+00:00",
+ "since_fact": 5,
+ "next_post_at": "2026-12-23T00:35:41+00:00",
  "recent": [
-  {
-   "title": "Talent Beyond Borders: changing the narrative around international students – from tuition to talent",
-   "outlet": "The PIE News"
-  },
   {
    "title": "70% of visa refusals for UK study visas come from seven countries",
    "outlet": "The PIE News"
@@ -4741,12 +4795,16 @@
   {
    "title": "Cyprus’s Schengen bid could widen north–south divide for international students",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "“Far easier to demolish than it is to rebuild”: Australia’s 2027 warning",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "Википедия",
   "The PIE News",
   "Inside Higher Ed",
+  "The PIE News",
   "The PIE News",
   "The PIE News"
  ],
