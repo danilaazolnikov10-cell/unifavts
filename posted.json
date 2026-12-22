@@ -4140,7 +4140,7 @@
   }
  ],
  "since_fact": 4,
- "next_post_at": "2026-12-22T12:15:00+00:00",
+ "next_post_at": "2026-12-22T18:56:27+00:00",
  "recent": [
   {
    "title": "Talent Beyond Borders: changing the narrative around international students – from tuition to talent",
@@ -4752,7 +4752,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
- "ranking_day": "2026-12-21",
+ "ranking_day": "2026-12-22",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4804,7 +4804,8 @@
   "gras:2026:AS0213",
   "arwuc:2026:India",
   "gras:2026:AS0212",
-  "rise:2026:AS0513"
+  "rise:2026:AS0513",
+  "qs_11_20"
  ],
  "profiled": [
   "Rockefeller University",
