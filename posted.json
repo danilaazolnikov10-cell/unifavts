@@ -328,7 +328,8 @@
   "University of Wrocław",
   "University of La Plata",
   "National Cheng Kung University",
-  "University of Tehran"
+  "University of Tehran",
+  "University of Jaffna"
  ],
  "seen": [
   "741cd072e273",
@@ -2949,9 +2950,35 @@
   "ce62a9e9afe7",
   "54444c6ff566",
   "eb90202683fe",
-  "c7e18d10eabc"
+  "c7e18d10eabc",
+  "c400439ee7c4",
+  "d1b62a8835ea",
+  "920771cd6274",
+  "56a29d05764b",
+  "3697408abb7c",
+  "394918179be1",
+  "77f2236660bf",
+  "56522b42eec9",
+  "8599d398195c",
+  "62cf9ad623a3",
+  "9a7fbc32d1b1",
+  "967a12bf8fe1",
+  "6431f4983d1e",
+  "61dd8405be04",
+  "04267a1b341b",
+  "b2d2109eccd4",
+  "978de1371f1c",
+  "a718b7cc42fa",
+  "d0ede57ded1c",
+  "2ba3137317bd",
+  "dc7d566a7856",
+  "8870f878293a",
+  "bebd1742f7d2",
+  "8270e0a4d36f",
+  "fce454b5ac9c",
+  "ff33cbc4fff1"
  ],
- "last_kind": "admissions",
+ "last_kind": "fact",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -4185,10 +4212,76 @@
    "rating": 6.5,
    "timely": 1,
    "tier": "reserve"
+  },
+  {
+   "id": "d1b62a8835ea",
+   "link": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+   "outlet": "Inside Higher Ed",
+   "kind": "admissions",
+   "title": "ED Restricts APA Accreditation Arm",
+   "date": "2026-12-23T22:00:00+00:00",
+   "rating": 8.1,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "56522b42eec9",
+   "link": "https://hechingerreport.org/college-closure-tracker/",
+   "outlet": "The Hechinger Report",
+   "kind": "admissions",
+   "title": "College Closure Tracker",
+   "date": "2026-12-23T16:23:01+00:00",
+   "rating": 7.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "967a12bf8fe1",
+   "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "outlet": "Quanta Magazine",
+   "kind": "science",
+   "title": "The Year Mathematics Changed Forever",
+   "date": "2026-12-23T15:18:59+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "61dd8405be04",
+   "link": "https://thepienews.com/chinese-students-say-expanded-us-visa-restriction-has-left-hundreds-in-limbo/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Chinese students say expanded US visa restriction has left hundreds in limbo",
+   "date": "2026-12-23T13:51:02+00:00",
+   "rating": 9.4,
+   "timely": 1,
+   "tier": "top"
+  },
+  {
+   "id": "978de1371f1c",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+   "date": "2026-12-23T07:41:56-05:00",
+   "rating": 6.1,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "dc7d566a7856",
+   "link": "https://thepienews.com/2026-in-review-the-stories-that-shaped-international-education-in-canada2026-in-review-the-stories-that-shaped-international-education-in-canada/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "2026 in review: The stories that shaped international education in Canada",
+   "date": "2026-12-23T10:05:16+00:00",
+   "rating": 6.5,
+   "timely": 1,
+   "tier": "reserve"
   }
  ],
- "since_fact": 6,
- "next_post_at": "2026-12-23T18:16:06+00:00",
+ "since_fact": 0,
+ "next_post_at": "2026-12-24T00:07:55+00:00",
  "recent": [
   {
    "title": "Unis must adapt partnerships as China reshapes market",
@@ -4792,11 +4885,11 @@
   }
  ],
  "last_outlets": [
-  "Inside Higher Ed",
   "The PIE News",
   "The PIE News",
   "The PIE News",
-  "The PIE News"
+  "The PIE News",
+  "Википедия"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
