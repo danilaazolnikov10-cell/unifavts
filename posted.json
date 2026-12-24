@@ -2976,9 +2976,10 @@
   "bebd1742f7d2",
   "8270e0a4d36f",
   "fce454b5ac9c",
-  "ff33cbc4fff1"
+  "ff33cbc4fff1",
+  "904a9c6ad9d2"
  ],
- "last_kind": "fact",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -4247,17 +4248,6 @@
    "tier": "reserve"
   },
   {
-   "id": "61dd8405be04",
-   "link": "https://thepienews.com/chinese-students-say-expanded-us-visa-restriction-has-left-hundreds-in-limbo/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Chinese students say expanded US visa restriction has left hundreds in limbo",
-   "date": "2026-12-23T13:51:02+00:00",
-   "rating": 9.4,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "978de1371f1c",
    "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
    "outlet": "ScienceDaily",
@@ -4280,13 +4270,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 0,
- "next_post_at": "2026-12-24T00:07:55+00:00",
+ "since_fact": 1,
+ "next_post_at": "2026-12-24T03:59:14+00:00",
  "recent": [
-  {
-   "title": "Unis must adapt partnerships as China reshapes market",
-   "outlet": "The PIE News"
-  },
   {
    "title": "US: OPT fee proposal exposes divide in Indian applicants",
    "outlet": "The PIE News"
@@ -4882,14 +4868,18 @@
   {
    "title": "A call for collective advocacy in international education in 2027",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Chinese students say expanded US visa restriction has left hundreds in limbo",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
   "The PIE News",
   "The PIE News",
   "The PIE News",
-  "The PIE News",
-  "Википедия"
+  "Википедия",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
