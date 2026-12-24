@@ -4271,7 +4271,7 @@
   }
  ],
  "since_fact": 1,
- "next_post_at": "2026-12-24T10:02:21+00:00",
+ "next_post_at": "2026-12-24T17:23:29+00:00",
  "recent": [
   {
    "title": "US: OPT fee proposal exposes divide in Indian applicants",
@@ -4883,7 +4883,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
- "ranking_day": "2026-12-23",
+ "ranking_day": "2026-12-24",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4937,7 +4937,8 @@
   "gras:2026:AS0212",
   "rise:2026:AS0513",
   "qs_11_20",
-  "the_11_20"
+  "the_11_20",
+  "arwuc:2026:Australia"
  ],
  "profiled": [
   "Rockefeller University",
