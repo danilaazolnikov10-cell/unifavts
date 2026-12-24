@@ -2977,7 +2977,25 @@
   "8270e0a4d36f",
   "fce454b5ac9c",
   "ff33cbc4fff1",
-  "904a9c6ad9d2"
+  "904a9c6ad9d2",
+  "f228378f04e0",
+  "6123bb61a7f0",
+  "7c437509558c",
+  "e8a7855b1102",
+  "fef0291fcd1e",
+  "f3ffe535757b",
+  "32e63a595ce7",
+  "6772c9517219",
+  "cc8142a386f6",
+  "678f81bc44e4",
+  "28332c26199e",
+  "5b89d7265f6c",
+  "465cd4e498a4",
+  "30ccc0cf6557",
+  "6102202e6837",
+  "552ab63d30cc",
+  "6d938dfcbf34",
+  "3cb57621db50"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3268,61 +3286,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "5ecf837b9719",
-   "link": "https://thepienews.com/universities-urged-to-rethink-expansion-at-going-global-2026/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Universities urged to rethink expansion at Going Global 2026",
-   "date": "2026-11-23T13:10:49+00:00",
-   "rating": 7.0,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "9e1a831cc649",
-   "link": "https://www.insidehighered.com/news/quick-takes/2026/11/23/arizona-universities-defer-rush-spring-semester",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "Arizona Universities Push Rush to Spring Semester",
-   "date": "2026-11-23T08:00:00+00:00",
-   "rating": 6.5,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "93e0a0e29ef6",
-   "link": "https://www.insidehighered.com/news/government/science-research-policy/2026/11/23/vaccine-injuries-5g-harms-and-more-research",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "Vaccine Injuries, 5G Harms and More: The Research Trump Is Funding",
-   "date": "2026-11-23T08:00:00+00:00",
-   "rating": 6.1,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "2b121389b164",
-   "link": "https://www.sciencealert.com/after-60-years-chemists-finally-isolate-elusive-molecules-thought-too-unstable-to-survive",
-   "outlet": "ScienceAlert",
-   "kind": "science",
-   "title": "After 60 Years, Chemists Finally Isolate Elusive Molecules Thought Too Unstable to Survive",
-   "date": "2026-11-23T06:00:00+00:00",
-   "rating": 7.1,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "781c0604c48f",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
-   "outlet": "ScienceDaily",
-   "kind": "science",
-   "title": "Archaeologists reveal a powerful Iron Age king may have been a woman",
-   "date": "2026-11-23T00:30:23-05:00",
-   "rating": 6.1,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "0d6c17c85dbc",
    "link": "https://thepienews.com/brazils-bilingual-school-boom-fuels-study-abroad-ambitions/",
@@ -4215,17 +4178,6 @@
    "tier": "reserve"
   },
   {
-   "id": "d1b62a8835ea",
-   "link": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "ED Restricts APA Accreditation Arm",
-   "date": "2026-12-23T22:00:00+00:00",
-   "rating": 8.1,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "56522b42eec9",
    "link": "https://hechingerreport.org/college-closure-tracker/",
    "outlet": "The Hechinger Report",
@@ -4268,15 +4220,22 @@
    "rating": 6.5,
    "timely": 1,
    "tier": "reserve"
+  },
+  {
+   "id": "6102202e6837",
+   "link": "https://thepienews.com/brunel-and-exeter-pick-gurugram-for-their-first-campuses-in-india/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Brunel and Exeter pick Gurugram for their first campuses in India",
+   "date": "2026-12-24T05:42:59+00:00",
+   "rating": 6.5,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 1,
- "next_post_at": "2026-12-24T17:23:29+00:00",
+ "since_fact": 2,
+ "next_post_at": "2026-12-24T23:30:35+00:00",
  "recent": [
-  {
-   "title": "US: OPT fee proposal exposes divide in Indian applicants",
-   "outlet": "The PIE News"
-  },
   {
    "title": "The PIE Live Germany marks Deutschland’s rise as a ‘top four’ study destination",
    "outlet": "The PIE News"
@@ -4872,14 +4831,18 @@
   {
    "title": "Chinese students say expanded US visa restriction has left hundreds in limbo",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "ED Restricts APA Accreditation Arm",
+   "outlet": "Inside Higher Ed"
   }
  ],
  "last_outlets": [
   "The PIE News",
   "The PIE News",
-  "The PIE News",
   "Википедия",
-  "The PIE News"
+  "The PIE News",
+  "Inside Higher Ed"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
