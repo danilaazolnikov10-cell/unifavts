@@ -4223,7 +4223,7 @@
   }
  ],
  "since_fact": 3,
- "next_post_at": "2026-12-25T09:05:54+00:00",
+ "next_post_at": "2026-12-25T16:26:43+00:00",
  "recent": [
   {
    "title": "Robotic therapy for stroke patients",
@@ -4835,7 +4835,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
- "ranking_day": "2026-12-24",
+ "ranking_day": "2026-12-25",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4890,7 +4890,8 @@
   "rise:2026:AS0513",
   "qs_11_20",
   "the_11_20",
-  "arwuc:2026:Australia"
+  "arwuc:2026:Australia",
+  "rise:2026:AS0207"
  ],
  "profiled": [
   "Rockefeller University",
