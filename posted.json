@@ -2995,7 +2995,19 @@
   "6102202e6837",
   "552ab63d30cc",
   "6d938dfcbf34",
-  "3cb57621db50"
+  "3cb57621db50",
+  "5379d2916224",
+  "82053285ff35",
+  "8bd18a8d71a5",
+  "70014b334474",
+  "63fd8ac6d280",
+  "42547b7888f5",
+  "6d2b67a8acd9",
+  "2c42585982cc",
+  "ee9ef03f46fd",
+  "143227a623dd",
+  "c10c02235771",
+  "8e6b0d7b05d2"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3286,28 +3298,6 @@
   "University of the West Indies Open Campus"
  ],
  "pool": [
-  {
-   "id": "0d6c17c85dbc",
-   "link": "https://thepienews.com/brazils-bilingual-school-boom-fuels-study-abroad-ambitions/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Brazil’s bilingual school boom fuels study abroad ambitions",
-   "date": "2026-11-24T17:09:40+00:00",
-   "rating": 6.9,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "c218307c4bde",
-   "link": "https://monitor.icef.com/2026/11/the-changing-shape-of-japanese-student-mobility/",
-   "outlet": "ICEF Monitor",
-   "kind": "admissions",
-   "title": "The changing shape of Japanese student mobility",
-   "date": "2026-11-24T15:34:51+00:00",
-   "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "7c3f08682427",
    "link": "https://www.highereddive.com/news/how-colleges-and-schools-can-grow-career-focused-dual-enrollment/875769/",
@@ -3903,17 +3893,6 @@
    "tier": "reserve"
   },
   {
-   "id": "261f09340a5b",
-   "link": "https://monitor.icef.com/2026/12/year-in-review-what-we-learned-in-2026/",
-   "outlet": "ICEF Monitor",
-   "kind": "admissions",
-   "title": "Year in review: What we learned in 2026",
-   "date": "2026-12-17T19:30:17+00:00",
-   "rating": 8.4,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "59a6ef9dd3de",
    "link": "https://monitor.icef.com/2026/12/icef-podcast-the-outlook-for-international-student-recruitment-in-2027/",
    "outlet": "ICEF Monitor",
@@ -4222,13 +4201,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 3,
- "next_post_at": "2026-12-25T16:26:43+00:00",
+ "since_fact": 4,
+ "next_post_at": "2026-12-25T22:54:38+00:00",
  "recent": [
-  {
-   "title": "Robotic therapy for stroke patients",
-   "outlet": "MIT Technology Review"
-  },
   {
    "title": "Is the lower tuition offered by branch campuses enough to attract Indian students?",
    "outlet": "ICEF Monitor"
@@ -4824,14 +4799,18 @@
   {
    "title": "India and EU deepen research ties with Horizon Europe deal",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Year in review: What we learned in 2026",
+   "outlet": "ICEF Monitor"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "Википедия",
   "The PIE News",
   "Inside Higher Ed",
-  "The PIE News"
+  "The PIE News",
+  "ICEF Monitor"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
