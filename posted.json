@@ -4134,17 +4134,6 @@
    "tier": "reserve"
   },
   {
-   "id": "7486e2e8230c",
-   "link": "https://thepienews.com/india-and-eu-deepen-research-ties-with-horizon-europe-deal/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "India and EU deepen research ties with Horizon Europe deal",
-   "date": "2026-12-21T12:53:43+00:00",
-   "rating": 7.1,
-   "timely": 1,
-   "tier": "top"
-  },
-  {
    "id": "eec6457a0fcb",
    "link": "https://thepienews.com/beech-side-views-new-year-new-thinking-about-international-education/",
    "outlet": "The PIE News",
@@ -4233,13 +4222,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 2,
- "next_post_at": "2026-12-24T23:30:35+00:00",
+ "since_fact": 3,
+ "next_post_at": "2026-12-25T03:07:04+00:00",
  "recent": [
-  {
-   "title": "The PIE Live Germany marks Deutschland’s rise as a ‘top four’ study destination",
-   "outlet": "The PIE News"
-  },
   {
    "title": "Robotic therapy for stroke patients",
    "outlet": "MIT Technology Review"
@@ -4835,14 +4820,18 @@
   {
    "title": "ED Restricts APA Accreditation Arm",
    "outlet": "Inside Higher Ed"
+  },
+  {
+   "title": "India and EU deepen research ties with Horizon Europe deal",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
   "The PIE News",
-  "The PIE News",
   "Википедия",
   "The PIE News",
-  "Inside Higher Ed"
+  "Inside Higher Ed",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
