@@ -3761,17 +3761,6 @@
    "tier": "reserve"
   },
   {
-   "id": "cb231e9e5a96",
-   "link": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "FT probe finds UK Home Office has changed visa criteria – but won’t tell unis the details",
-   "date": "2026-12-14T17:40:14+00:00",
-   "rating": 8.9,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "b471200f58a8",
    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
    "outlet": "Quanta Magazine",
@@ -4201,13 +4190,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 4,
- "next_post_at": "2026-12-25T22:54:38+00:00",
+ "since_fact": 5,
+ "next_post_at": "2026-12-26T02:33:22+00:00",
  "recent": [
-  {
-   "title": "Is the lower tuition offered by branch campuses enough to attract Indian students?",
-   "outlet": "ICEF Monitor"
-  },
   {
    "title": "A Strange New Time Crystal Emerges From Synchronized Vibrations",
    "outlet": "ScienceAlert"
@@ -4803,14 +4788,18 @@
   {
    "title": "Year in review: What we learned in 2026",
    "outlet": "ICEF Monitor"
+  },
+  {
+   "title": "FT probe finds UK Home Office has changed visa criteria – but won’t tell unis the details",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "Википедия",
   "The PIE News",
   "Inside Higher Ed",
   "The PIE News",
-  "ICEF Monitor"
+  "ICEF Monitor",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-19T13:09:28+00:00",
