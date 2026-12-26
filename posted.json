@@ -4191,7 +4191,7 @@
   }
  ],
  "since_fact": 5,
- "next_post_at": "2026-12-26T14:45:58+00:00",
+ "next_post_at": "2026-12-26T20:20:04+00:00",
  "recent": [
   {
    "title": "A Strange New Time Crystal Emerges From Synchronized Vibrations",
@@ -4803,7 +4803,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
- "ranking_day": "2026-12-25",
+ "ranking_day": "2026-12-26",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4859,7 +4859,8 @@
   "qs_11_20",
   "the_11_20",
   "arwuc:2026:Australia",
-  "rise:2026:AS0207"
+  "rise:2026:AS0207",
+  "qs_top10"
  ],
  "profiled": [
   "Rockefeller University",
