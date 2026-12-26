@@ -4191,7 +4191,7 @@
   }
  ],
  "since_fact": 5,
- "next_post_at": "2026-12-26T07:54:53+00:00",
+ "next_post_at": "2026-12-26T14:45:58+00:00",
  "recent": [
   {
    "title": "A Strange New Time Crystal Emerges From Synchronized Vibrations",
@@ -4802,7 +4802,7 @@
   "The PIE News"
  ],
  "arwu_year": 2026,
- "arwu_year_at": "2026-12-19T13:09:28+00:00",
+ "arwu_year_at": "2026-12-26T14:23:10+00:00",
  "ranking_day": "2026-12-25",
  "rank_hist": [
   "arwus:2026:0",
@@ -4944,7 +4944,7 @@
  ],
  "article_day": "2026-12-26",
  "deadlines_week": "2026-52",
- "poll_day": "2026-12-20",
+ "poll_day": "2026-12-26",
  "poll_hist": [
   "p_country",
   "p_main",
@@ -4980,7 +4980,8 @@
   "quiz:City University of Hong Kong|The University of Texas at Austin|University of California, San Francisco",
   "q_sat",
   "quiz:Southeast University|The University of Manchester|University of Texas Southwestern Medical Center",
-  "quiz:Harvard University|Rockefeller University|Sichuan University"
+  "quiz:Harvard University|Rockefeller University|Sichuan University",
+  "quiz:Harbin Institute of Technology|Stanford University|University of Bonn"
  ],
  "tips_day": "2026-11-12",
  "tips_hist": [
