@@ -3022,7 +3022,19 @@
   "acfaf643d090",
   "4252d73cfe93",
   "8497064506ed",
-  "884ee348071c"
+  "884ee348071c",
+  "d66b264cfd4e",
+  "8011f27a21a3",
+  "dc78af40260b",
+  "3f04a29fe868",
+  "113b7943aa86",
+  "01ed0bf9a6c2",
+  "ea6407f88916",
+  "51b592e73d1a",
+  "dc278a2ba3fc",
+  "e6af4f97ff53",
+  "961650fe6aaa",
+  "8bfc84624153"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3312,42 +3324,16 @@
   "Universidad Central de Venezuela",
   "University of the West Indies Open Campus",
   "Universidad de los Andes (Chile)",
-  "Universidad de los Andes (Venezuela)"
+  "Universidad de los Andes (Venezuela)",
+  "University of the Republic (Uruguay)",
+  "National University of Colombia",
+  "Chiang Mai University",
+  "University of Pisa",
+  "University of Turin",
+  "University of Naples Federico II",
+  "University of Palermo"
  ],
  "pool": [
-  {
-   "id": "2549be15374e",
-   "link": "https://monitor.icef.com/2026/11/leakproofing-a-toolkit-for-optimising-your-enrolment-pipeline/",
-   "outlet": "ICEF Monitor",
-   "kind": "admissions",
-   "title": "Leakproofing: A toolkit for optimising your enrolment pipeline",
-   "date": "2026-11-26T19:05:24+00:00",
-   "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "6e910b85e0ae",
-   "link": "https://thepienews.com/nepals-new-rules-could-push-responsible-education-agencies-out-of-business/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Nepal’s new rules could push responsible education agencies out of business",
-   "date": "2026-11-26T16:40:04+00:00",
-   "rating": 7.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "d25a45a9e68e",
-   "link": "https://thepienews.com/iran-looks-to-online-courses-to-recruit-students-in-kenya/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Iran looks to online courses to recruit students in Kenya",
-   "date": "2026-11-26T11:31:49+00:00",
-   "rating": 6.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
   {
    "id": "f7c430bedf7a",
    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
@@ -3789,17 +3775,6 @@
    "tier": "reserve"
   },
   {
-   "id": "59a6ef9dd3de",
-   "link": "https://monitor.icef.com/2026/12/icef-podcast-the-outlook-for-international-student-recruitment-in-2027/",
-   "outlet": "ICEF Monitor",
-   "kind": "admissions",
-   "title": "ICEF Podcast: The outlook for international student recruitment in 2027",
-   "date": "2026-12-17T19:06:21+00:00",
-   "rating": 7.9,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "542a232debca",
    "link": "https://thepienews.com/south-korea-may-bar-students-with-limited-korean-from-part-time-work/",
    "outlet": "The PIE News",
@@ -4097,13 +4072,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 7,
- "next_post_at": "2026-12-27T16:07:03+00:00",
+ "since_fact": 8,
+ "next_post_at": "2026-12-27T21:22:58+00:00",
  "recent": [
-  {
-   "title": "One test, five markets: What do Australia’s student visa changes mean for South Asian recruitment?",
-   "outlet": "ICEF Monitor"
-  },
   {
    "title": "Myanmar students flock to Germany, Malaysia as market diversifies",
    "outlet": "The PIE News"
@@ -4699,14 +4670,18 @@
   {
    "title": "OfS grants MLA College degree awarding powers",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "ICEF Podcast: The outlook for international student recruitment in 2027",
+   "outlet": "ICEF Monitor"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "ICEF Monitor",
   "The PIE News",
   "ScienceDaily",
-  "The PIE News"
+  "The PIE News",
+  "ICEF Monitor"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
