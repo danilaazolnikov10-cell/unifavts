@@ -329,7 +329,8 @@
   "University of La Plata",
   "National Cheng Kung University",
   "University of Tehran",
-  "University of Jaffna"
+  "University of Jaffna",
+  "University of Turin"
  ],
  "seen": [
   "741cd072e273",
@@ -3034,9 +3035,10 @@
   "dc278a2ba3fc",
   "e6af4f97ff53",
   "961650fe6aaa",
-  "8bfc84624153"
+  "8bfc84624153",
+  "0db22f726a05"
  ],
- "last_kind": "admissions",
+ "last_kind": "fact",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -4072,8 +4074,8 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 8,
- "next_post_at": "2026-12-27T21:22:58+00:00",
+ "since_fact": 0,
+ "next_post_at": "2026-12-28T01:11:30+00:00",
  "recent": [
   {
    "title": "Myanmar students flock to Germany, Malaysia as market diversifies",
@@ -4677,11 +4679,11 @@
   }
  ],
  "last_outlets": [
-  "ICEF Monitor",
   "The PIE News",
   "ScienceDaily",
   "The PIE News",
-  "ICEF Monitor"
+  "ICEF Monitor",
+  "Википедия"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
