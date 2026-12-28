@@ -3037,9 +3037,30 @@
   "961650fe6aaa",
   "8bfc84624153",
   "0db22f726a05",
-  "bedc6a16f654"
+  "bedc6a16f654",
+  "7a31939b71a3",
+  "031b028b326e",
+  "2111c7684c5b",
+  "39db7344563c",
+  "610a3842738a",
+  "bf1c2c3d1e2f",
+  "1f716324e265",
+  "bece170f3a83",
+  "66255b86fd44",
+  "85a38e145ca2",
+  "42c46f023ffd",
+  "5a4af2500231",
+  "159ea79d8866",
+  "acff034bb9ee",
+  "ee7c27b3d6a3",
+  "787c8e49ae02",
+  "6184ed056708",
+  "2bfeb4114f59",
+  "1445880b7ef2",
+  "0ef8fb451a04",
+  "ccd8795ee81a"
  ],
- "last_kind": "admissions",
+ "last_kind": "science",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3338,28 +3359,6 @@
  ],
  "pool": [
   {
-   "id": "f7c430bedf7a",
-   "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-   "outlet": "MIT Technology Review",
-   "kind": "science",
-   "title": "How cutting-edge prosthetics can help probe the human mind",
-   "date": "2026-11-27T10:00:00+00:00",
-   "rating": 6.6,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "77bdaced24fd",
-   "link": "https://thepienews.com/goverment-urges-universities-to-move-away-from-static-models/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Universities urged to abandon ‘static’ models amid global uncertainty",
-   "date": "2026-11-27T08:30:00+00:00",
-   "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "9cc2428d431e",
    "link": "https://www.highereddive.com/news/education-department-rescinds-118-guidance-documents/876505/",
    "outlet": "Higher Ed Dive",
@@ -3609,17 +3608,6 @@
    "title": "Transfer by Design",
    "date": "2026-12-10T08:00:00+00:00",
    "rating": 6.5,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "6372549b903f",
-   "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-   "outlet": "Quanta Magazine",
-   "kind": "science",
-   "title": "The AI Avalanche Continues to Sweep Over Math",
-   "date": "2026-12-11T16:15:03+00:00",
-   "rating": 7.6,
    "timely": 0,
    "tier": "reserve"
   },
@@ -4053,13 +4041,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 1,
- "next_post_at": "2026-12-28T12:34:36+00:00",
+ "since_fact": 2,
+ "next_post_at": "2026-12-29T00:10:05+00:00",
  "recent": [
-  {
-   "title": "New Fossil Confirms a Human Ancestor Appeared 200,000 Years Earlier Than Expected",
-   "outlet": "ScienceAlert"
-  },
   {
    "title": "3 Questions With Travis Ulrich, Senior Vice President at Terra Dotta",
    "outlet": "Inside Higher Ed"
@@ -4655,14 +4639,18 @@
   {
    "title": "UK sector urged to unite as BCA squeeze bites",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "The AI Avalanche Continues to Sweep Over Math",
+   "outlet": "Quanta Magazine"
   }
  ],
  "last_outlets": [
-  "ScienceDaily",
   "The PIE News",
   "ICEF Monitor",
   "Википедия",
-  "The PIE News"
+  "The PIE News",
+  "Quanta Magazine"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
