@@ -3036,9 +3036,10 @@
   "e6af4f97ff53",
   "961650fe6aaa",
   "8bfc84624153",
-  "0db22f726a05"
+  "0db22f726a05",
+  "bedc6a16f654"
  ],
- "last_kind": "fact",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3356,17 +3357,6 @@
    "date": "2026-11-27T08:30:00+00:00",
    "rating": 6.5,
    "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "a1e4bd96ea15",
-   "link": "https://thepienews.com/australia-adds-aud-1500-onshore-charge-for-student-visa-applicants/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
-   "date": "2026-11-30T15:01:29+00:00",
-   "rating": 8.4,
-   "timely": 1,
    "tier": "reserve"
   },
   {
@@ -3722,17 +3712,6 @@
    "tier": "reserve"
   },
   {
-   "id": "f38bda2d223d",
-   "link": "https://thepienews.com/uk-sector-urged-to-unite-as-bca-squeeze-bites/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "UK sector urged to unite as BCA squeeze bites",
-   "date": "2026-12-16T14:08:20+00:00",
-   "rating": 8.4,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
    "id": "24080b997c78",
    "link": "https://thepienews.com/finland-to-tie-student-residence-permits-to-language-proficiency/",
    "outlet": "The PIE News",
@@ -4074,13 +4053,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 0,
- "next_post_at": "2026-12-28T01:11:30+00:00",
+ "since_fact": 1,
+ "next_post_at": "2026-12-28T03:57:57+00:00",
  "recent": [
-  {
-   "title": "Myanmar students flock to Germany, Malaysia as market diversifies",
-   "outlet": "The PIE News"
-  },
   {
    "title": "New Fossil Confirms a Human Ancestor Appeared 200,000 Years Earlier Than Expected",
    "outlet": "ScienceAlert"
@@ -4676,14 +4651,18 @@
   {
    "title": "ICEF Podcast: The outlook for international student recruitment in 2027",
    "outlet": "ICEF Monitor"
+  },
+  {
+   "title": "UK sector urged to unite as BCA squeeze bites",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "ScienceDaily",
   "The PIE News",
   "ICEF Monitor",
-  "Википедия"
+  "Википедия",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
