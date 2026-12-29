@@ -3058,9 +3058,27 @@
   "2bfeb4114f59",
   "1445880b7ef2",
   "0ef8fb451a04",
-  "ccd8795ee81a"
+  "ccd8795ee81a",
+  "686e199a5509",
+  "fdc7896ae18d",
+  "47feafec73d2",
+  "cc6381be69e7",
+  "7f944f5ff2eb",
+  "c4bed470bba4",
+  "c59c8aa47229",
+  "2affac293e64",
+  "2f36694fd876",
+  "5efa9c58f7e7",
+  "acc297123649",
+  "f7fab74bd7a1",
+  "4578982f5daa",
+  "c868924bf420",
+  "2058b7031920",
+  "3035d8a74405",
+  "9dbf9ecb5c63",
+  "cfbebced3669"
  ],
- "last_kind": "science",
+ "last_kind": "admissions",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3700,17 +3718,6 @@
    "tier": "reserve"
   },
   {
-   "id": "24080b997c78",
-   "link": "https://thepienews.com/finland-to-tie-student-residence-permits-to-language-proficiency/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Finland to tie student residence permits to language proficiency",
-   "date": "2026-12-16T13:44:24+00:00",
-   "rating": 8.4,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
    "id": "116f95969a9f",
    "link": "https://thepienews.com/australia-overhauls-skilled-migration-points-test/",
    "outlet": "The PIE News",
@@ -4041,13 +4048,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 2,
- "next_post_at": "2026-12-29T13:20:13+00:00",
+ "since_fact": 3,
+ "next_post_at": "2026-12-29T21:57:30+00:00",
  "recent": [
-  {
-   "title": "3 Questions With Travis Ulrich, Senior Vice President at Terra Dotta",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "Refugee student route aims to bring 40 students to UK universities in 2027",
    "outlet": "The PIE News"
@@ -4643,14 +4646,18 @@
   {
    "title": "The AI Avalanche Continues to Sweep Over Math",
    "outlet": "Quanta Magazine"
+  },
+  {
+   "title": "Finland to tie student residence permits to language proficiency",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "ICEF Monitor",
   "Википедия",
   "The PIE News",
-  "Quanta Magazine"
+  "Quanta Magazine",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
