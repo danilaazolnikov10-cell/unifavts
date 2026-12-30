@@ -4040,7 +4040,7 @@
   }
  ],
  "since_fact": 4,
- "next_post_at": "2026-12-30T09:02:55+00:00",
+ "next_post_at": "2026-12-30T16:58:58+00:00",
  "recent": [
   {
    "title": "Cambridge scientists create a $10 chip that could put a medical lab on your wrist",
@@ -4652,7 +4652,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
- "ranking_day": "2026-12-27",
+ "ranking_day": "2026-12-30",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4710,7 +4710,8 @@
   "arwuc:2026:Australia",
   "rise:2026:AS0207",
   "qs_top10",
-  "arwuc:2026:France"
+  "arwuc:2026:France",
+  "rise:2026:AS0402"
  ],
  "profiled": [
   "Rockefeller University",
