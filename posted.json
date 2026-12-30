@@ -3078,7 +3078,29 @@
   "9dbf9ecb5c63",
   "cfbebced3669",
   "31d102868141",
-  "563251f0e3fa"
+  "563251f0e3fa",
+  "d136d3510a05",
+  "495b3cf36960",
+  "8b187759e9aa",
+  "a0bc18111fa4",
+  "56648fe23bac",
+  "a1e43c342345",
+  "701f0d2cff79",
+  "ca3ad27f1995",
+  "a43d9ad39ffc",
+  "8766cb0c8811",
+  "cef6b2be1bd7",
+  "a82d9704fae2",
+  "c9bd92a6e21f",
+  "32a1c3470657",
+  "911b0418227d",
+  "fe37c7b9686b",
+  "443f8329e5c1",
+  "8d847dcbc322",
+  "9db39f34ee8e",
+  "434efb255fd6",
+  "f50d4f962dde",
+  "4bea8d66bbfc"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -4037,15 +4059,33 @@
    "rating": 6.5,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "cef6b2be1bd7",
+   "link": "https://thepienews.com/us-the-stories-that-shaped-international-education-in-2026/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "US: The stories that shaped international education in 2026",
+   "date": "2026-12-30T13:58:20+00:00",
+   "rating": 7.6,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "fe37c7b9686b",
+   "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+   "outlet": "MIT Technology Review",
+   "kind": "science",
+   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+   "date": "2026-12-30T10:00:00+00:00",
+   "rating": 7.0,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 4,
- "next_post_at": "2026-12-30T16:58:58+00:00",
+ "since_fact": 5,
+ "next_post_at": "2026-12-30T23:50:21+00:00",
  "recent": [
-  {
-   "title": "Cambridge scientists create a $10 chip that could put a medical lab on your wrist",
-   "outlet": "ScienceDaily"
-  },
   {
    "title": "Who Is Left Out if We Stop Writing?",
    "outlet": "Inside Higher Ed"
@@ -4641,14 +4681,18 @@
   {
    "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
    "outlet": "Inside Higher Ed"
+  },
+  {
+   "title": "Australia’s 485 visa just got harder to plan around – here’s what changed",
+   "outlet": "The PIE News"
   }
  ],
  "last_outlets": [
-  "Википедия",
   "The PIE News",
   "Quanta Magazine",
   "The PIE News",
-  "Inside Higher Ed"
+  "Inside Higher Ed",
+  "The PIE News"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
