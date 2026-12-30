@@ -3076,7 +3076,9 @@
   "2058b7031920",
   "3035d8a74405",
   "9dbf9ecb5c63",
-  "cfbebced3669"
+  "cfbebced3669",
+  "31d102868141",
+  "563251f0e3fa"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3784,17 +3786,6 @@
    "tier": "reserve"
   },
   {
-   "id": "bfa0df4f31fc",
-   "link": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
-   "outlet": "Inside Higher Ed",
-   "kind": "admissions",
-   "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
-   "date": "2026-12-17T08:00:00+00:00",
-   "rating": 7.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "be425a25f4ee",
    "link": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
    "outlet": "Inside Higher Ed",
@@ -4048,13 +4039,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 3,
- "next_post_at": "2026-12-29T21:57:30+00:00",
+ "since_fact": 4,
+ "next_post_at": "2026-12-30T02:49:11+00:00",
  "recent": [
-  {
-   "title": "Refugee student route aims to bring 40 students to UK universities in 2027",
-   "outlet": "The PIE News"
-  },
   {
    "title": "Cambridge scientists create a $10 chip that could put a medical lab on your wrist",
    "outlet": "ScienceDaily"
@@ -4650,14 +4637,18 @@
   {
    "title": "Finland to tie student residence permits to language proficiency",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
+   "outlet": "Inside Higher Ed"
   }
  ],
  "last_outlets": [
-  "ICEF Monitor",
   "Википедия",
   "The PIE News",
   "Quanta Magazine",
-  "The PIE News"
+  "The PIE News",
+  "Inside Higher Ed"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
