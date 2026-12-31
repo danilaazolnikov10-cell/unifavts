@@ -3102,7 +3102,7 @@
   "f50d4f962dde",
   "4bea8d66bbfc"
  ],
- "last_kind": "admissions",
+ "last_kind": "science",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3830,17 +3830,6 @@
    "tier": "reserve"
   },
   {
-   "id": "92179a827a0f",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-   "outlet": "ScienceDaily",
-   "kind": "science",
-   "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
-   "date": "2026-12-16T21:57:16-05:00",
-   "rating": 7.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "196fbe7aa7a3",
    "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
    "outlet": "NASA",
@@ -4083,13 +4072,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 5,
- "next_post_at": "2026-12-30T23:50:21+00:00",
+ "since_fact": 6,
+ "next_post_at": "2026-12-31T04:25:39+00:00",
  "recent": [
-  {
-   "title": "Who Is Left Out if We Stop Writing?",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "Enroly: UK CAS issuance falls 24% as visa refusals jump 44%",
    "outlet": "The PIE News"
@@ -4685,14 +4670,18 @@
   {
    "title": "Australia’s 485 visa just got harder to plan around – here’s what changed",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+   "outlet": "ScienceDaily"
   }
  ],
  "last_outlets": [
-  "The PIE News",
   "Quanta Magazine",
   "The PIE News",
   "Inside Higher Ed",
-  "The PIE News"
+  "The PIE News",
+  "ScienceDaily"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
