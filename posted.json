@@ -330,7 +330,8 @@
   "National Cheng Kung University",
   "University of Tehran",
   "University of Jaffna",
-  "University of Turin"
+  "University of Turin",
+  "University of Pisa"
  ],
  "seen": [
   "741cd072e273",
@@ -3100,9 +3101,27 @@
   "9db39f34ee8e",
   "434efb255fd6",
   "f50d4f962dde",
-  "4bea8d66bbfc"
+  "4bea8d66bbfc",
+  "5560c6d9f943",
+  "4821202b859b",
+  "4811db8ae017",
+  "a3c4d5794f86",
+  "5b424e8697cd",
+  "425227da0315",
+  "49cbedfcc77c",
+  "ca00b413f2cd",
+  "ca019b6c49d0",
+  "e66576e0ed7e",
+  "17b1e1f185cd",
+  "ab9d27f1a042",
+  "695000c0a345",
+  "96b834233d5d",
+  "8337508a83b9",
+  "ffa7db686790",
+  "ca17a4b2c876",
+  "96b73c2568f6"
  ],
- "last_kind": "science",
+ "last_kind": "fact",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -4070,10 +4089,43 @@
    "rating": 7.0,
    "timely": 0,
    "tier": "reserve"
+  },
+  {
+   "id": "49cbedfcc77c",
+   "link": "https://thepienews.com/year-in-review-2026-south-asias-biggest-international-education-stories/",
+   "outlet": "The PIE News",
+   "kind": "admissions",
+   "title": "Year in review 2026: South Asia’s biggest international education stories",
+   "date": "2026-12-31T14:09:27+00:00",
+   "rating": 7.5,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "ca17a4b2c876",
+   "link": "https://www.sciencealert.com/breakthrough-lets-physicists-see-an-atoms-quantum-state-without-shining-light-on-it",
+   "outlet": "ScienceAlert",
+   "kind": "science",
+   "title": "Breakthrough Lets Physicists 'See' an Atom's Quantum State Without Shining Light on It",
+   "date": "2026-12-31T05:00:00+00:00",
+   "rating": 7.0,
+   "timely": 0,
+   "tier": "reserve"
+  },
+  {
+   "id": "96b73c2568f6",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+   "outlet": "ScienceDaily",
+   "kind": "science",
+   "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+   "date": "2026-12-30T23:05:50-05:00",
+   "rating": 7.5,
+   "timely": 0,
+   "tier": "reserve"
   }
  ],
- "since_fact": 6,
- "next_post_at": "2026-12-31T18:39:53+00:00",
+ "since_fact": 0,
+ "next_post_at": "2027-01-01T00:59:36+00:00",
  "recent": [
   {
    "title": "Enroly: UK CAS issuance falls 24% as visa refusals jump 44%",
@@ -4677,11 +4729,11 @@
   }
  ],
  "last_outlets": [
-  "Quanta Magazine",
   "The PIE News",
   "Inside Higher Ed",
   "The PIE News",
-  "ScienceDaily"
+  "ScienceDaily",
+  "Википедия"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
