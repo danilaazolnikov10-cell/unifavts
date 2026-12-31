@@ -4073,7 +4073,7 @@
   }
  ],
  "since_fact": 6,
- "next_post_at": "2026-12-31T10:55:23+00:00",
+ "next_post_at": "2026-12-31T18:39:53+00:00",
  "recent": [
   {
    "title": "Enroly: UK CAS issuance falls 24% as visa refusals jump 44%",
@@ -4685,7 +4685,7 @@
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
- "ranking_day": "2026-12-30",
+ "ranking_day": "2026-12-31",
  "rank_hist": [
   "arwus:2026:0",
   "gras:2026:AS0215",
@@ -4744,7 +4744,8 @@
   "rise:2026:AS0207",
   "qs_top10",
   "arwuc:2026:France",
-  "rise:2026:AS0402"
+  "rise:2026:AS0402",
+  "grasc:2026:AS0505:United States"
  ],
  "profiled": [
   "Rockefeller University",
