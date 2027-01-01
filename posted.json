@@ -3120,7 +3120,18 @@
   "ffa7db686790",
   "ca17a4b2c876",
   "96b73c2568f6",
-  "10e678da25b4"
+  "10e678da25b4",
+  "df9d8561a453",
+  "49cf7897ea99",
+  "4f8a60e64187",
+  "67a1fd49f875",
+  "ee544ee98e61",
+  "4ed5994fe25f",
+  "17b99302f7d4",
+  "313566e284f1",
+  "7571a7caf4cc",
+  "2400d4d93cbc",
+  "2a94042b1b09"
  ],
  "last_kind": "admissions",
  "extra_universities": [
@@ -3483,17 +3494,6 @@
    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
    "date": "2026-12-02T10:00:00+00:00",
    "rating": 6.5,
-   "timely": 1,
-   "tier": "reserve"
-  },
-  {
-   "id": "3a093e74bacf",
-   "link": "https://thepienews.com/permanent-residency-not-a-guarantee-but-canada-needs-and-wants-talent/",
-   "outlet": "The PIE News",
-   "kind": "admissions",
-   "title": "Permanent residency not a guarantee but Canada “needs and wants talent”",
-   "date": "2026-12-01T17:51:55+00:00",
-   "rating": 7.5,
    "timely": 1,
    "tier": "reserve"
   },
@@ -3916,17 +3916,6 @@
    "tier": "reserve"
   },
   {
-   "id": "ed5c71733373",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "outlet": "NASA",
-   "kind": "science",
-   "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "date": "2026-12-18T16:56:28+00:00",
-   "rating": 7.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "65982424f837",
    "link": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
    "outlet": "Inside Higher Ed",
@@ -3945,28 +3934,6 @@
    "title": "Protect College Sports Act beats the clock to clear the Senate",
    "date": "2026-12-21T15:48:20-05:00",
    "rating": 7.0,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "7ecca652a1ae",
-   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "outlet": "NASA",
-   "kind": "science",
-   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "date": "2026-12-21T20:25:40+00:00",
-   "rating": 7.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
-   "id": "9c60b82d8920",
-   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "outlet": "NASA",
-   "kind": "science",
-   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "date": "2026-12-21T19:56:24+00:00",
-   "rating": 7.6,
    "timely": 0,
    "tier": "reserve"
   },
@@ -4115,7 +4082,7 @@
   }
  ],
  "since_fact": 1,
- "next_post_at": "2027-01-01T12:54:09+00:00",
+ "next_post_at": "2027-01-01T20:33:07+00:00",
  "recent": [
   {
    "title": "5 Things to Know About Work Colleges",
