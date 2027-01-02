@@ -3131,9 +3131,10 @@
   "313566e284f1",
   "7571a7caf4cc",
   "2400d4d93cbc",
-  "2a94042b1b09"
+  "2a94042b1b09",
+  "3f326dd1166e"
  ],
- "last_kind": "admissions",
+ "last_kind": "science",
  "extra_universities": [
   "University of Sydney",
   "University of Auckland",
@@ -3982,17 +3983,6 @@
    "tier": "reserve"
   },
   {
-   "id": "967a12bf8fe1",
-   "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
-   "outlet": "Quanta Magazine",
-   "kind": "science",
-   "title": "The Year Mathematics Changed Forever",
-   "date": "2026-12-23T15:18:59+00:00",
-   "rating": 7.6,
-   "timely": 0,
-   "tier": "reserve"
-  },
-  {
    "id": "978de1371f1c",
    "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
    "outlet": "ScienceDaily",
@@ -4081,13 +4071,9 @@
    "tier": "reserve"
   }
  ],
- "since_fact": 1,
- "next_post_at": "2027-01-01T20:33:07+00:00",
+ "since_fact": 2,
+ "next_post_at": "2027-01-02T02:31:40+00:00",
  "recent": [
-  {
-   "title": "5 Things to Know About Work Colleges",
-   "outlet": "Inside Higher Ed"
-  },
   {
    "title": "Proposed new OPT fee would decimate the international talent pipeline",
    "outlet": "The PIE News"
@@ -4683,14 +4669,18 @@
   {
    "title": "No visa, no borders: how online research programs are opening up elite education",
    "outlet": "The PIE News"
+  },
+  {
+   "title": "The Year Mathematics Changed Forever",
+   "outlet": "Quanta Magazine"
   }
  ],
  "last_outlets": [
-  "Inside Higher Ed",
   "The PIE News",
   "ScienceDaily",
   "Википедия",
-  "The PIE News"
+  "The PIE News",
+  "Quanta Magazine"
  ],
  "arwu_year": 2026,
  "arwu_year_at": "2026-12-26T14:23:10+00:00",
